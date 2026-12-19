@@ -46,6 +46,11 @@
 
 \renewcommand{\familydefault}{\sfdefault}
 
+
+% import textfiles from folder
+\newcommand{\textdir}{text}
+\newcommand{\ruletext}[1]{\input{\textdir/#1.txt}}
+
 % section headers
 \titlespacing{\chapter}{0pt}{0pt}{0pt}
 
@@ -115,7 +120,9 @@
 
 \begin{document}
 
+\hypersetup{pageanchor=false}
 \maketitle
+\hypersetup{pageanchor=true}
 
 \etocsettocstyle
   {\Huge\begin{center}
@@ -133,17 +140,17 @@
 \begin{enumerate}
 \tightlist
 \item
-\input{1.1.txt}
+\ruletext{1.1}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Értelmezés)}
-\input{1.i_1.txt}
+\ruletext{1.i_1}
 \end{expl}
 
 \begin{hunexpl}
 \section*{(Hazai alkalmazás)}
-\input{1.i_2.txt}
+\ruletext{1.i_2}
 \end{hunexpl}
 
 
@@ -151,16 +158,16 @@
 
 \begin{enumerate}
 \item
-\input{2.1.txt}
+\ruletext{2.1}
 \item
-\input{2.2.txt}
+\ruletext{2.2}
 \item
-\input{2.3.txt}
+\ruletext{2.3}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Magyarázat \#1)}
-\input{2.e_1.txt}
+\ruletext{2.e_1}
 \end{expl}
 
 
@@ -168,143 +175,143 @@
 
 \begin{enumerate}
 \item
-\input{3.1.txt}
+\ruletext{3.1}
   \begin{enumerate}
   \item
-  \input{3.1.1.txt}
+  \ruletext{3.1.1}
   \item
-  \input{3.1.2.txt}
+  \ruletext{3.1.2}
   \item
-  \input{3.1.3.txt}
+  \ruletext{3.1.3}
   \end{enumerate}
 \item
-\input{3.2.txt}
+\ruletext{3.2}
   \begin{enumerate}
   \item
-  \input{3.2.1.txt}
+  \ruletext{3.2.1}
   \item
-  \input{3.2.2.txt}
+  \ruletext{3.2.2}
   \item
-  \input{3.2.3.txt}
+  \ruletext{3.2.3}
   \item
-  \input{3.2.4.txt}
+  \ruletext{3.2.4}
   \item
-  \input{3.2.5.txt}
+  \ruletext{3.2.5}
   \item
-  \input{3.2.6.txt}
+  \ruletext{3.2.6}
   \item
-  \input{3.2.7.txt}
+  \ruletext{3.2.7}
   \end{enumerate}
 \item
-\input{3.3.txt}
+\ruletext{3.3}
   \begin{enumerate}
   \tightlist
   \item
-  \input{3.3.1.txt}
+  \ruletext{3.3.1}
   \item
-  \input{3.3.2.txt}
+  \ruletext{3.3.2}
   \item
-  \input{3.3.3.txt}
+  \ruletext{3.3.3}
   \item
-  \input{3.3.4.txt}
+  \ruletext{3.3.4}
   \end{enumerate}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Magyarázat \#1)}
-\input{3.e_1.txt}
+\ruletext{3.e_1}
 
 \section*{(Magyarázat \#2)}
-\input{3.e_2.txt}
+\ruletext{3.e_2}
 
 \section*{(Magyarázat \#3)}
-\input{3.e_3.txt}
+\ruletext{3.e_3}
 \end{expl}
 
-\includepdf{octogon_on_platform.pdf}
-\includepdf{octogon_on_floor.pdf}
-\includepdf{octogon_on_platform_2_judges.pdf}
-\includepdf{octogon_on_floor_2_judges.pdf}
-\includepdf{octogon_mat.pdf}
+\includepdf{figures/octogon_on_platform.pdf}
+\includepdf{figures/octogon_on_floor.pdf}
+\includepdf{figures/octogon_on_platform_2_judges.pdf}
+\includepdf{figures/octogon_on_floor_2_judges.pdf}
+\includepdf{figures/octogon_mat.pdf}
 
 
 \chapter{Versenyző}
 
 \begin{enumerate}
 \item
-\input{4.1.txt}
+\ruletext{4.1}
 
   \begin{enumerate}
   \item
-  \input{4.1.1.txt}
+  \ruletext{4.1.1}
   \item
-  \input{4.1.2.txt}
+  \ruletext{4.1.2}
   \item
-  \input{4.1.3.txt}
+  \ruletext{4.1.3}
   \item
-  \input{4.1.4.txt}
+  \ruletext{4.1.4}
   \item
-  \input{4.1.5.txt}
+  \ruletext{4.1.5}
   \end{enumerate}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Értelmezés)}
-\input{4.i_1.txt}
+\ruletext{4.i_1}
 
 \section*{(Értelmezés)}
-\input{4.i_2.txt}
+\ruletext{4.i_2}
 
 \section*{(Értelmezés)}
-\input{4.i_3.txt}
+\ruletext{4.i_3}
 \end{expl}
 
 \begin{enumerate}[resume*]
 \item
-\input{4.2.txt}
+\ruletext{4.2}
 
   \begin{enumerate}
   \item
-  \input{4.2.1.txt}
+  \ruletext{4.2.1}
 
     \begin{enumerate}
     \item
-    \input{4.2.1.1.txt}
+    \ruletext{4.2.1.1}
     \end{enumerate}
 
   \item
-  \input{4.2.2.txt}
+  \ruletext{4.2.2}
   \item
-  \input{4.2.3.txt}
+  \ruletext{4.2.3}
   \item
-  \input{4.2.4.txt}
+  \ruletext{4.2.4}
   \item
-  \input{4.2.5.txt}
+  \ruletext{4.2.5}
 
     \begin{enumerate}
     \item
-    \input{4.2.5.1.txt}
+    \ruletext{4.2.5.1}
 
     \item
-    \input{4.2.5.2.txt}
+    \ruletext{4.2.5.2}
     \item
-    \input{4.2.5.3.txt}
+    \ruletext{4.2.5.3}
     \end{enumerate}
 
   \end{enumerate}
 
 \item
-\input{4.3.txt}
+\ruletext{4.3}
 
   \begin{enumerate}
   \item
-  \input{4.3.1.txt}
+  \ruletext{4.3.1}
   \item
-  \input{4.3.2.txt}
+  \ruletext{4.3.2}
   \item
-  \input{4.3.3.txt}
+  \ruletext{4.3.3}
   \item
-  \input{4.3.4.txt}
+  \ruletext{4.3.4}
   \end{enumerate}
 
 \end{enumerate}
@@ -312,38 +319,38 @@
 \begin{expl}
 
 \section*{(Magyarázat \#1)}
-\input{4.e_1.txt}
+\ruletext{4.e_1}
 
 \section*{(Magyarázat \#2)}
-\input{4.e_2.txt}
+\ruletext{4.e_2}
 
 \section*{(Magyarázat \#3)}
-\input{4.e_3.txt}
+\ruletext{4.e_3}
 
 \section*{(Magyarázat \#4)}
-\input{4.e_4.txt}
+\ruletext{4.e_4}
 
 \section*{(Magyarázat \#5)}
-\input{4.e_5.txt}
+\ruletext{4.e_5}
 
 \section*{(Magyarázat \#6)}
-\input{4.e_6.txt}
+\ruletext{4.e_6}
 
 \section*{(Magyarázat \#7)}
-\input{4.e_7.txt}
+\ruletext{4.e_7}
 
 \section*{(Magyarázat \#8)}
-\input{4.e_8.txt}
+\ruletext{4.e_8}
 
 \section*{(Magyarázat \#9)}
-\input{4.e_9.txt}
+\ruletext{4.e_9}
 
 \section*{(Magyarázat \#10)}
-\input{4.e_10.txt}
+\ruletext{4.e_10}
 
 \begin{hunexpl}
 \section*{(Hazai alkalmazás)}
-\input{4.i_h.txt}
+\ruletext{4.i_h}
 \end{hunexpl}
 
 \end{expl}
@@ -356,7 +363,7 @@
 \begin{enumerate}
 
 \item
-\input{5.1.txt}
+\ruletext{5.1}
 
   \begin{enumerate}
   \item 8 férfi és női súlycsoport
@@ -407,7 +414,7 @@
   \end{enumerate}
 
 \item
-\input{5.2.txt}
+\ruletext{5.2}
 
 \begin{center}
 \begin{tabular}{ |l|l|l|l| }
@@ -427,7 +434,7 @@
 
 \begin{samepage}
 \item
-\input{5.3.txt}
+\ruletext{5.3}
 
 \begin{center}
 \begin{tabular}{ |l|l|l|l| }
@@ -459,7 +466,7 @@
 \end{samepage}
 
 \item
-\input{5.4.txt}
+\ruletext{5.4}
 
 \begin{center}
 \begin{tabular}{ |l|l|l|l| }
@@ -481,7 +488,7 @@
 
 \newpage
 \item
-\input{5.5.txt}
+\ruletext{5.5}
 \begin{center}
 \begin{tabular}{ |l|l|l|l| }
  \hline
@@ -513,7 +520,7 @@
   \begin{enumerate}
   \begin{samepage}
   \item
-  \input{5.5.1.txt}
+  \ruletext{5.5.1}
 
     \begin{center}
     \begin{tabular}{ |l|l|l|l| }
@@ -579,7 +586,7 @@
 
 \newpage
 \item
-\input{5.6.txt}
+\ruletext{5.6}
 
 \begin{center}
 \begin{tabular}{ |m{6em}|m{4em}|m{4em}|m{4em}|m{4em}|m{4em}|m{4em}|m{6em}| }
@@ -599,10 +606,10 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 
 \begin{expl}
 \section*{(Magyarázat \#1)}
-\input{5.e_1.txt}
+\ruletext{5.e_1}
 
 \section*{(Magyarázat \#2)}
-\input{5.e_2.txt}
+\ruletext{5.e_2}
 \end{expl}
 
 \restoregeometry
@@ -613,39 +620,39 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 \begin{enumerate}
 
 \item
-\input{6.1.txt}
+\ruletext{6.1}
 
   \begin{enumerate}
   \item
-  \input{6.1.1.txt}
+  \ruletext{6.1.1}
   \item
-  \input{6.1.2.txt}
+  \ruletext{6.1.2}
   \end{enumerate}
 
 \item
-\input{6.2.txt}
+\ruletext{6.2}
 
   \begin{enumerate}
   \item
-  \input{6.2.1.txt}
+  \ruletext{6.2.1}
   \item
-  \input{6.2.2.txt}
+  \ruletext{6.2.2}
   \end{enumerate}
 
 \item
-\input{6.3.txt}
+\ruletext{6.3}
 \item
-\input{6.4.txt}
+\ruletext{6.4}
 \item
-\input{6.5.txt}
+\ruletext{6.5}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Értelmezés)}
-\input{6.i_1.txt}
+\ruletext{6.i_1}
 
 \section*{(Magyarázat \#1)}
-\input{6.e_1.txt}
+\ruletext{6.e_1}
 \end{expl}
 
 
@@ -653,18 +660,18 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 
 \begin{enumerate}
 \item
-\input{7.1.txt}
+\ruletext{7.1}
 
   \begin{enumerate}
   \item
-  \input{7.1.1.txt}
+  \ruletext{7.1.1}
   \item
-  \input{7.1.2.txt}
+  \ruletext{7.1.2}
   \item
-  \input{7.1.3.txt}
+  \ruletext{7.1.3}
   \end{enumerate}
 \item
-\input{7.2.txt}
+\ruletext{7.2}
 \end{enumerate}
 
 
@@ -672,11 +679,11 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 
 \begin{enumerate}
 \item
-\input{8.1.txt}
+\ruletext{8.1}
 \item
-\input{8.2.txt}
+\ruletext{8.2}
 \item
-\input{8.3.txt}
+\ruletext{8.3}
 \end{enumerate}
 
 
@@ -684,43 +691,43 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 
 \begin{enumerate}
 \item
-\input{9.1.txt}
+\ruletext{9.1}
 \item
-\input{9.2.txt}
+\ruletext{9.2}
 
   \begin{enumerate}
   \item
-  \input{9.2.1.txt}
+  \ruletext{9.2.1}
   \item
-  \input{9.2.2.txt}
+  \ruletext{9.2.2}
   \end{enumerate}
 
 \item
-\input{9.3.txt}
+\ruletext{9.3}
 
   \begin{enumerate}
   \item
-  \input{9.3.1.txt}
+  \ruletext{9.3.1}
   \end{enumerate}
 
 \item
-\input{9.4.txt}
+\ruletext{9.4}
 \item
-\input{9.5.txt}
+\ruletext{9.5}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Magyarázat \#1)}
-\input{9.e_1.txt}
+\ruletext{9.e_1}
 
 \section*{(Magyarázat \#2)}
-\input{9.e_2.txt}
+\ruletext{9.e_2}
 
 \section*{(Magyarázat \#3)}
-\input{9.e_3.txt}
+\ruletext{9.e_3}
 
 \section*{(Magyarázat \#4)}
-\input{9.e_4.txt}
+\ruletext{9.e_4}
 \end{expl}
 
 
@@ -728,63 +735,63 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 
 \begin{enumerate}
 \item
-\input{10.1.txt}
+\ruletext{10.1}
 
 \item
-\input{10.2.txt}
+\ruletext{10.2}
 
 \item
-\input{10.3.txt}
+\ruletext{10.3}
 
 \item
-\input{10.4.txt}
+\ruletext{10.4}
 
   \begin{enumerate}
   \item
-  \input{10.4.1.txt}
+  \ruletext{10.4.1}
   \item
-  \input{10.4.2.txt}
+  \ruletext{10.4.2}
   \item
-  \input{10.4.3.txt}
+  \ruletext{10.4.3}
   \item
-  \input{10.4.4.txt}
+  \ruletext{10.4.4}
   \item
-  \input{10.4.5.txt}
+  \ruletext{10.4.5}
   \item
-  \input{10.4.6.txt}
+  \ruletext{10.4.6}
   \item
-  \input{10.4.7.txt}
+  \ruletext{10.4.7}
     \begin{enumerate}
     \item
-    \input{10.4.7.1.txt}
+    \ruletext{10.4.7.1}
     \end{enumerate}
   \item
-  \input{10.4.8.txt}
+  \ruletext{10.4.8}
   \end{enumerate}
 
 \item
-\input{10.5.txt}
+\ruletext{10.5}
   \begin{enumerate}
   \item
-  \input{10.5.1.txt}
+  \ruletext{10.5.1}
   \item
-  \input{10.5.2.txt}
+  \ruletext{10.5.2}
   \item
-  \input{10.5.3.txt}
+  \ruletext{10.5.3}
   \item
-  \input{10.5.4.txt}
+  \ruletext{10.5.4}
   \item
-  \input{10.5.5.txt}
+  \ruletext{10.5.5}
   \end{enumerate}
 
 \end{enumerate}
 
 \begin{expl}
 \section*{(Magyarázat \#1)}
-\input{10.e_1.txt}
+\ruletext{10.e_1}
 
 \section*{(Irányelv)}
-\input{10.e_2.txt}
+\ruletext{10.e_2}
 \end{expl}
 
 
@@ -792,21 +799,21 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 
 \begin{enumerate}
 \item
-\input{11.1.txt}
+\ruletext{11.1}
   \begin{enumerate}
     \item
-    \input{11.1.1.txt}
+    \ruletext{11.1.1}
     \item
-    \input{11.1.2.txt}
+    \ruletext{11.1.2}
   \end{enumerate}
 
 \item
-\input{11.2.txt}
+\ruletext{11.2}
     \begin{enumerate}
     \item
-    \input{11.2.1.txt}
+    \ruletext{11.2.1}
     \item
-    \input{11.2.2.txt}
+    \ruletext{11.2.2}
     \end{enumerate}
 \end{enumerate}
 
@@ -815,56 +822,60 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 
 \begin{enumerate}
 \item
-\input{12.1.txt}
+\ruletext{12.1}
     \begin{enumerate}
     \item
-    \input{12.1.1.txt}
+    \ruletext{12.1.1}
     \item
-    \input{12.1.2.txt}
+    \ruletext{12.1.2}
     \end{enumerate}
 \item
-\input{12.2.txt}
+\ruletext{12.2}
     \begin{enumerate}
     \item
-    \input{12.2.1.txt}
+    \ruletext{12.2.1}
     \item
-    \input{12.2.2.txt}
+    \ruletext{12.2.2}
     \item
-    \input{12.2.3.txt}
+    \ruletext{12.2.3}
     \item
-    \input{12.2.4.txt}
+    \ruletext{12.2.4}
     \end{enumerate}
 \item
-\input{12.3.txt}
+\ruletext{12.3}
     \begin{enumerate}
     \item
-    \input{12.3.1.txt}
+    \ruletext{12.3.1}
     \item
-    \input{12.3.2.txt}
+    \ruletext{12.3.2}
     \item
-    \input{12.3.3.txt}
+    \ruletext{12.3.3}
     \item
-    \input{12.3.4.txt}
+    \ruletext{12.3.4}
     \item
-    \input{12.3.5.txt}
+    \ruletext{12.3.5}
+        \begin{enumerate}
+        \item
+        \ruletext{12.3.5.1}
+        \end{enumerate}
     \end{enumerate}
 \item
-\input{12.4.txt}
+\ruletext{12.4}
     \begin{enumerate}
     \item
-    \input{12.4.1.txt}
+    \ruletext{12.4.1}
     \end{enumerate}
 \item
-\input{12.5.txt}
+\ruletext{12.5}
     \begin{enumerate}
     \item
-    \input{12.5.1.txt}
+    \ruletext{12.5.1}
     \end{enumerate}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Magyarázat \#1)}
-\input{12.e_1.txt}
+\ruletext{12.e_1}
 
 \end{expl}
 
@@ -873,15 +884,15 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 
 \begin{enumerate}
 \item
-\input{13.1.txt}
+\ruletext{13.1}
 \item
-\input{13.2.txt}
+\ruletext{13.2}
 \item
-\input{13.3.txt}
+\ruletext{13.3}
 \item
-\input{13.4.txt}
+\ruletext{13.4}
 \item
-\input{13.5.txt}
+\ruletext{13.5}
 \end{enumerate}
 
 
@@ -889,69 +900,73 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 
 \begin{enumerate}
 \item
-\input{14.1.txt}
+\ruletext{14.1}
 \item
-\input{14.2.txt}
+\ruletext{14.2}
 \item
-\input{14.3.txt}
-\item
-\input{14.4.txt}
+\ruletext{14.3}
     \begin{enumerate}
     \item
-    \input{14.4.1.txt}
+    \ruletext{14.3.1}
+    \end{enumerate}
+\item
+\ruletext{14.4}
+    \begin{enumerate}
+    \item
+    \ruletext{14.4.1}
         \begin{enumerate}
         \item
-        \input{14.4.1.1.txt}
+        \ruletext{14.4.1.1}
         \item
-        \input{14.4.1.2.txt}
+        \ruletext{14.4.1.2}
         \item
-        \input{14.4.1.3.txt}
+        \ruletext{14.4.1.3}
         \item
-        \input{14.4.1.4.txt}
+        \ruletext{14.4.1.4}
         \item
-        \input{14.4.1.5.txt}
+        \ruletext{14.4.1.5}
         \item
-        \input{14.4.1.6.txt}
+        \ruletext{14.4.1.6}
         \item
-        \input{14.4.1.7.txt}
+        \ruletext{14.4.1.7}
         \item
-        \input{14.4.1.8.txt}
+        \ruletext{14.4.1.8}
         \item
-        \input{14.4.1.9.txt}
+        \ruletext{14.4.1.9}
         \item
-        \input{14.4.1.10.txt}
+        \ruletext{14.4.1.10}
         \item
-        \input{14.4.1.11.txt}
+        \ruletext{14.4.1.11}
         \item
-        \input{14.4.1.12.txt}
+        \ruletext{14.4.1.12}
         \item
-        \input{14.4.1.13.txt}
+        \ruletext{14.4.1.13}
         \end{enumerate}
     \item
-    \input{14.4.2.txt}
+    \ruletext{14.4.2}
     \end{enumerate}
 \item
-\input{14.5.txt}
+\ruletext{14.5}
 \item
-\input{14.6.txt}
+\ruletext{14.6}
 \item
-\input{14.7.txt}
+\ruletext{14.7}
     \begin{enumerate}
     \item
-    \input{14.7.1.txt}
+    \ruletext{14.7.1}
     \end{enumerate}
 \item
-\input{14.8.txt}
+\ruletext{14.8}
 \end{enumerate}
 
 \begin{expl}
 
 \section*{(Értelmezés)}
-\input{14.e_1.txt}
+\ruletext{14.e_1}
 
 
 \section*{(Magyarázat \#1)}
-%\input{14.e_2.txt}
+%\ruletext{14.e_2}
 %todo: vagy ezt a részt én fordítom le, vagy később visszatérek, és filokba teszem a tartalmat
 
 ``Gam-jeom''
@@ -959,20 +974,19 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 \begin{enumerate}
 \def\labelenumi{\roman{enumi}.}
 \item
-  Crossing the Boundary Line:\\
-   A ``Gam-jeom'' shall be declared when one
-  foot of a contestant crosses the Boundary Line. No ``Gam-jeom'' will
-  be declared if a contestant crosses the boundary line as a result of a
-  prohibited act by the opposing contestant.
+    Crossing the Boundary Line:\\
+    A “Gam-jeom” shall be declared if any part of a
+    contestant’s foot crosses the Boundary Line. No “Gam-jeom” will be
+    declared if a contestant crosses the boundary line as a result of a
+    prohibited act by the opposing contestant.
+
 \item
-  Falling down:\\
- ``Gam-jeom'' shall be declared for falling down.
-  However, if a contestant falls down due to the opponent's prohibited
-  acts ``Gam-jeom'' penalty shall not be given to the fallen contestant,
-  while a penalty shall be given to the opponent. If both contestants
-  fall as a result of incidental collision, or in case a contestant who
-  received a point with turning kick falls down, no penalty shall be
-  given.
+    Falling down:\\ ``Gam-jeom'' shall be declared for falling down. However, if
+    a contestant falls down due to the opponent's prohibited acts
+    ``Gam-jeom'' penalty shall not be given to the fallen contestant, while
+    a penalty shall be given to the opponent. If both contestants fall as a
+    result of incidental collision, or in case a contestant who received a
+    point with turning kick falls down, no penalty shall be given.
 \item
   Avoiding or delaying the match:
 
@@ -1116,49 +1130,49 @@ the round conclusion.
 
 \begin{enumerate}
 \item
-\input{15.1.txt}
+\ruletext{15.1}
 \item
-\input{15.2.txt}
+\ruletext{15.2}
 \item
-\input{15.3.txt}
+\ruletext{15.3}
 \item
-\input{15.4.txt}
+\ruletext{15.4}
     \begin{enumerate}
     \item
-    \input{15.4.1.txt}
+    \ruletext{15.4.1}
     \item
-    \input{15.4.2.txt}
+    \ruletext{15.4.2}
     \item
-    \input{15.4.3.txt}
+    \ruletext{15.4.3}
     \item
-    \input{15.4.4.txt}
+    \ruletext{15.4.4}
     \item
-    \input{15.4.5.txt}
+    \ruletext{15.4.5}
     \end{enumerate}
 \item
-\input{15.5.txt}
+\ruletext{15.5}
     \begin{enumerate}
     \item
-    \input{15.5.1.txt}
+    \ruletext{15.5.1}
     \item
-    \input{15.5.2.txt}
+    \ruletext{15.5.2}
     \item
-    \input{15.5.3.txt}
+    \ruletext{15.5.3}
     \item
-    \input{15.5.4.txt}
+    \ruletext{15.5.4}
     \end{enumerate}
 \end{enumerate}
 
 \begin{expl}
 
 \section*{(Magyarázat \#1)}
-\input{15.e_1.txt}
+\ruletext{15.e_1}
 \section*{(Magyarázat \#2)}
-\input{15.e_2.txt}
+\ruletext{15.e_2}
 \section*{(Irányelv)}
-\input{15.e_3.txt}
+\ruletext{15.e_3}
 \section*{(Irányelv for the best of three (3) system)}
-\input{15.e_4.txt}
+\ruletext{15.e_4}
 \end{expl}
 
 
@@ -1166,40 +1180,40 @@ the round conclusion.
 
 \begin{enumerate}
 \item
-\input{16.1.txt}
+\ruletext{16.1}
 \item
-\input{16.2.txt}
+\ruletext{16.2}
 \item
-\input{16.3.txt}
+\ruletext{16.3}
 \item
-\input{16.4.txt}
+\ruletext{16.4}
 \item
-\input{16.5.txt}
+\ruletext{16.5}
 \item
-\input{16.6.txt}
+\ruletext{16.6}
 \item
-\input{16.7.txt}
+\ruletext{16.7}
 \item
-\input{16.8.txt}
+\ruletext{16.8}
 \item
-\input{16.9.txt}
+\ruletext{16.9}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Magyarázat \#1)}
-\input{16.e_1.txt}
+\ruletext{16.e_1}
 \section*{(Magyarázat \#2)}
-\input{16.e_2.txt}
+\ruletext{16.e_2}
 \section*{(Magyarázat \#3)}
-\input{16.e_3.txt}
+\ruletext{16.e_3}
 \section*{(Magyarázat \#4)}
-\input{16.e_4.txt}
+\ruletext{16.e_4}
 \section*{(Magyarázat \#5)}
-\input{16.e_5.txt}
+\ruletext{16.e_5}
 \section*{(Magyarázat \#6)}
-\input{16.e_6.txt}
+\ruletext{16.e_6}
 \section*{(Magyarázat \#7)}
-\input{16.e_7.txt}
+\ruletext{16.e_7}
 \end{expl}
 
 \chapter{Leütés}
@@ -1208,16 +1222,16 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 
 \begin{enumerate}
 \item
-\input{17.1.txt}
+\ruletext{17.1}
 \item
-\input{17.2.txt}
+\ruletext{17.2}
 \item
-\input{17.3.txt}
+\ruletext{17.3}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Magyarázat \#1)}
-\input{17.e_1.txt}
+\ruletext{17.e_1}
 \end{expl}
 
 
@@ -1225,58 +1239,58 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 
 \begin{enumerate}
 \item
-\input{18.1.txt}
+\ruletext{18.1}
     \begin{enumerate}
     \item
-    \input{18.1.1.txt}
+    \ruletext{18.1.1}
     \item
-    \input{18.1.2.txt}
+    \ruletext{18.1.2}
     \item
-    \input{18.1.3.txt}
+    \ruletext{18.1.3}
     \item
-    \input{18.1.4.txt}
+    \ruletext{18.1.4}
     \item
-    \input{18.1.5.txt}
+    \ruletext{18.1.5}
     \item
-    \input{18.1.6.txt}
+    \ruletext{18.1.6}
     \item
-    \input{18.1.7.txt}
+    \ruletext{18.1.7}
     \end{enumerate}
 \item
-\input{18.2.txt}
+\ruletext{18.2}
     \begin{enumerate}
     \item
-    \input{18.2.1.txt}
+    \ruletext{18.2.1}
     \item
-    \input{18.2.2.txt}
+    \ruletext{18.2.2}
     \item
-    \input{18.2.3.txt}
+    \ruletext{18.2.3}
     \item
-    \input{18.2.4.txt}
+    \ruletext{18.2.4}
     \item
-    \input{18.2.5.txt}
+    \ruletext{18.2.5}
     \item
-    \input{18.2.6.txt}
+    \ruletext{18.2.6}
     \item
-    \input{18.2.7.txt}
+    \ruletext{18.2.7}
     \end{enumerate}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Magyarázat \#1)}
-\input{18.e_1.txt}
+\ruletext{18.e_1}
 \section*{(Irányelv)}
-\input{10.e_2.txt}
+\ruletext{10.e_2}
 \section*{(Magyarázat \#2)}
-\input{18.e_3.txt}
+\ruletext{18.e_3}
 \section*{(Magyarázat \#3)}
-\input{18.e_4.txt}
+\ruletext{18.e_4}
 \section*{(Magyarázat \#4)}
-\input{18.e_5.txt}
+\ruletext{18.e_5}
 \section*{(Magyarázat \#5)}
-\input{18.e_6.txt}
+\ruletext{18.e_6}
 \section*{(Irányelv)}
-\input{18.e_7.txt}
+\ruletext{18.e_7}
 \end{expl}
 
 
@@ -1284,44 +1298,44 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 
 \begin{enumerate}
 \item
-\input{19.1.txt}
+\ruletext{19.1}
     \begin{enumerate}
     \item
-    \input{19.1.1.txt}
+    \ruletext{19.1.1}
     \item
-    \input{19.1.2.txt}
+    \ruletext{19.1.2}
         \begin{enumerate}
         \item
-        \input{19.1.2.1.txt}
+        \ruletext{19.1.2.1}
         \item
-        \input{19.1.2.2.txt}
+        \ruletext{19.1.2.2}
         \end{enumerate}
     \item
-    \input{19.1.3.txt}
+    \ruletext{19.1.3}
     \item
-    \input{19.1.4.txt}
+    \ruletext{19.1.4}
     \item
-    \input{19.1.5.txt}
+    \ruletext{19.1.5}
         \begin{enumerate}
         \item
-        \input{19.1.5.1.txt}
+        \ruletext{19.1.5.1}
         \item
-        \input{19.1.5.2.txt}
+        \ruletext{19.1.5.2}
         \end{enumerate}
     \item
-    \input{19.1.6.txt}
+    \ruletext{19.1.6}
     \item
-    \input{19.1.7.txt}
+    \ruletext{19.1.7}
     \item
-    \input{19.1.8.txt}
+    \ruletext{19.1.8}
     \end{enumerate}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Magyarázat \#1)}
-\input{19.e_1.txt}
+\ruletext{19.e_1}
 \section*{(Magyarázat \#2)}
-\input{19.e_2.txt}
+\ruletext{19.e_2}
 \end{expl}
 
 
@@ -1329,110 +1343,110 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 
 \begin{enumerate}
 \item
-\input{20.1.txt}
+\ruletext{20.1}
     \begin{enumerate}
     \item
-    \input{20.1.1.txt}
+    \ruletext{20.1.1}
     \item
-    \input{20.1.2.txt}
+    \ruletext{20.1.2}
     \end{enumerate}
 \item
-\input{20.2.txt}
+\ruletext{20.2}
     \begin{enumerate}
     \item
-    \input{20.2.1.txt}
+    \ruletext{20.2.1}
     \item
-    \input{20.2.2.txt}
+    \ruletext{20.2.2}
     \item
-    \input{20.2.3.txt}
+    \ruletext{20.2.3}
     \end{enumerate}
 \item
-\input{20.3.txt}
+\ruletext{20.3}
     \begin{enumerate}
     \item
-    \input{20.3.1.txt}
+    \ruletext{20.3.1}
     \item
-    \input{20.3.2.txt}
+    \ruletext{20.3.2}
         \begin{enumerate}
         \item
-        \input{20.3.2.1.txt}
+        \ruletext{20.3.2.1}
             \begin{enumerate}
             \item
-            \input{20.3.2.1.1.txt}
+            \ruletext{20.3.2.1.1}
             \item
-            \input{20.3.2.1.2.txt}
+            \ruletext{20.3.2.1.2}
             \item
-            \input{20.3.2.1.3.txt}
+            \ruletext{20.3.2.1.3}
             \item
-            \input{20.3.2.1.4.txt}
+            \ruletext{20.3.2.1.4}
             \item
-            \input{20.3.2.1.5.txt}
+            \ruletext{20.3.2.1.5}
             \end{enumerate}
         \item
-        \input{20.3.2.2.txt}
+        \ruletext{20.3.2.2}
             \begin{enumerate}
             \item
-            \input{20.3.2.2.1.txt}
+            \ruletext{20.3.2.2.1}
             \item
-            \input{20.3.2.2.2.txt}
+            \ruletext{20.3.2.2.2}
             \end{enumerate}
         \item
-        \input{20.3.2.3.txt}
+        \ruletext{20.3.2.3}
             \begin{enumerate}
             \item
-            \input{20.3.2.3.1.txt}
+            \ruletext{20.3.2.3.1}
             \end{enumerate}
         \item
-        \input{20.3.2.4.txt}
+        \ruletext{20.3.2.4}
             \begin{enumerate}
             \item
-            \input{20.3.2.4.1.txt}
+            \ruletext{20.3.2.4.1}
             \item
-            \input{20.3.2.4.2.txt}
+            \ruletext{20.3.2.4.2}
             \item
-            \input{20.3.2.4.3.txt}
+            \ruletext{20.3.2.4.3}
             \end{enumerate}
         \end{enumerate}
     \item
-    \input{20.3.3.txt}
+    \ruletext{20.3.3}
         \begin{enumerate}
         \item
-        \input{20.3.3.1.txt}
+        \ruletext{20.3.3.1}
         \item
-        \input{20.3.3.2.txt}
+        \ruletext{20.3.3.2}
         \end{enumerate}
     \item
-    \input{20.3.4.txt}
+    \ruletext{20.3.4}
         \begin{enumerate}
         \item
-        \input{20.3.4.1.txt}
+        \ruletext{20.3.4.1}
         \item
-        \input{20.3.4.2.txt}
+        \ruletext{20.3.4.2}
         \end{enumerate}
     \item
-    \input{20.3.5.txt}
+    \ruletext{20.3.5}
     \item
-    \input{20.3.6.txt}
+    \ruletext{20.3.6}
         \begin{enumerate}
         \item
-        \input{20.3.6.1.txt}
+        \ruletext{20.3.6.1}
         \item
-        \input{20.3.6.2.txt}
+        \ruletext{20.3.6.2}
         \end{enumerate}
     \end{enumerate}
 \item
-\input{20.4.txt}
+\ruletext{20.4}
 \end{enumerate}
 
 \begin{expl}
 \section*{(Magyarázat \#1)}
-\input{20.e_1.txt}
+\ruletext{20.e_1}
 \section*{(Értelmezés)}
-\input{20.e_2.txt}
+\ruletext{20.e_2}
 \section*{(Értelmezés)}
-\input{20.e_3.txt}
+\ruletext{20.e_3}
 \section*{(Irányelv)}
-\input{20.e_4.txt}
+\ruletext{20.e_4}
 \end{expl}
 
 
@@ -1440,88 +1454,88 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 
 \begin{enumerate}
 \item
-\input{21.1.txt}
+\ruletext{21.1}
     \begin{enumerate}
     \def\labelenumii{\roman{enumii})}
     \tightlist
     \item
-    \input{21.1.1.txt}
+    \ruletext{21.1.1}
     \item
-    \input{21.1.2.txt}
+    \ruletext{21.1.2}
     \item
-    \input{21.1.3.txt}
+    \ruletext{21.1.3}
     \item
-    \input{21.1.4.txt}
+    \ruletext{21.1.4}
     \item
-    \input{21.1.5.txt}
+    \ruletext{21.1.5}
     \item
-    \input{21.1.6.txt}
+    \ruletext{21.1.6}
     \item
-    \input{21.1.7.txt}
+    \ruletext{21.1.7}
     \end{enumerate}
 \item
-\input{21.2.txt}
+\ruletext{21.2}
 \item
-\input{21.3.txt}
+\ruletext{21.3}
     \begin{enumerate}
     \item
-    \input{21.3.1.txt}
+    \ruletext{21.3.1}
     \item \label{VR:CR}
-    \input{21.3.2.txt}
+    \ruletext{21.3.2}
     \item
-    \input{21.3.3.txt}
+    \ruletext{21.3.3}
     \end{enumerate}
 \item
-\input{21.4.txt}
+\ruletext{21.4}
 \item
-\input{21.5.txt}
+\ruletext{21.5}
 \item
-\input{21.6.txt}
+\ruletext{21.6}
 \item
-\input{21.7.txt}
+\ruletext{21.7}
     \begin{enumerate}
     \item
-    \input{21.7.1.txt}
+    \ruletext{21.7.1}
     \end{enumerate}
 \item
-\input{21.8.txt}
+\ruletext{21.8}
 \item
-\input{21.9.txt}
+\ruletext{21.9}
 \item
-\input{21.10.txt}
+\ruletext{21.10}
     \begin{enumerate}
     \item
-    \input{21.10.1.txt}
+    \ruletext{21.10.1}
     \item
-    \input{21.10.2.txt}
+    \ruletext{21.10.2}
     \item
-    \input{21.10.3.txt}
+    \ruletext{21.10.3}
     \item
-    \input{21.10.4.txt}
+    \ruletext{21.10.4}
     \item
-    \input{21.10.5.txt}
+    \ruletext{21.10.5}
         \begin{enumerate}
         \item
-        \input{21.10.5.1.txt}
+        \ruletext{21.10.5.1}
         \item
-        \input{21.10.5.2.txt}
+        \ruletext{21.10.5.2}
         \item
-        \input{21.10.5.3.txt}
+        \ruletext{21.10.5.3}
         \item
-        \input{21.10.5.4.txt}
+        \ruletext{21.10.5.4}
         \item
-        \input{21.10.5.5.txt}
+        \ruletext{21.10.5.5}
         \item
-        \input{21.10.5.6.txt}
+        \ruletext{21.10.5.6}
         \item
-        \input{21.10.5.7.txt}
+        \ruletext{21.10.5.7}
             \begin{enumerate}
             \item
-            \input{21.10.5.7.1.txt}
+            \ruletext{21.10.5.7.1}
             \item
-            \input{21.10.5.7.2.txt}
+            \ruletext{21.10.5.7.2}
             \item
-            \input{21.10.5.7.3.txt}
+            \ruletext{21.10.5.7.3}
             \end{enumerate}
         \end{enumerate}
     \end{enumerate}
@@ -1530,15 +1544,15 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 
 \chapter{Siket-Taekwondo}
 
-\input{22.txt}
+\ruletext{22}
 
 \begin{enumerate}
 \item
-\input{22.1.txt}
+\ruletext{22.1}
 \item
-\input{22.2.txt}
+\ruletext{22.2}
 \item
-\input{22.3.txt}
+\ruletext{22.3}
 \end{enumerate}
 
 
@@ -1546,73 +1560,73 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 
 \begin{enumerate}
 \item
-\input{23.1.txt}
+\ruletext{23.1}
 \item
-\input{23.2.txt}
+\ruletext{23.2}
 \item
-\input{23.3.txt}
+\ruletext{23.3}
     \begin{enumerate}
     \item
-    \input{23.3.1.txt}
+    \ruletext{23.3.1}
         \begin{enumerate}
         \item
-        \input{23.3.1.1.txt}
+        \ruletext{23.3.1.1}
         \item
-        \input{23.3.1.2.txt}
+        \ruletext{23.3.1.2}
         \item
-        \input{23.3.1.3.txt}
+        \ruletext{23.3.1.3}
         \item
-        \input{23.3.1.4.txt}
+        \ruletext{23.3.1.4}
         \item
-        \input{23.3.1.5.txt}
+        \ruletext{23.3.1.5}
         \item
-        \input{23.3.1.6.txt}
+        \ruletext{23.3.1.6}
         \item
-        \input{23.3.1.7.txt}
+        \ruletext{23.3.1.7}
         \item
-        \input{23.3.1.8.txt}
+        \ruletext{23.3.1.8}
         \end{enumerate}
     \item
-    \input{23.3.2.txt}
+    \ruletext{23.3.2}
         \begin{enumerate}
         \item
-        \input{23.3.2.1.txt}
+        \ruletext{23.3.2.1}
         \item
-        \input{23.3.2.2.txt}
+        \ruletext{23.3.2.2}
         \item
-        \input{23.3.2.3.txt}
+        \ruletext{23.3.2.3}
         \item
-        \input{23.3.2.4.txt}
+        \ruletext{23.3.2.4}
         \item
-        \input{23.3.2.5.txt}
+        \ruletext{23.3.2.5}
         \item
-        \input{23.3.2.6.txt}
+        \ruletext{23.3.2.6}
         \item
-        \input{23.3.2.7.txt}
+        \ruletext{23.3.2.7}
         \item
-        \input{23.3.2.8.txt}
+        \ruletext{23.3.2.8}
         \item
-        \input{23.3.2.9.txt}
+        \ruletext{23.3.2.9}
         \end{enumerate}
     \end{enumerate}
 \item
-\input{23.4.txt}
+\ruletext{23.4}
     \begin{enumerate}
     \item
-    \input{23.4.1.txt}
+    \ruletext{23.4.1}
     \item
-    \input{23.4.2.txt}
+    \ruletext{23.4.2}
     \item
-    \input{23.4.3.txt}
+    \ruletext{23.4.3}
     \item
-    \input{23.4.4.txt}
+    \ruletext{23.4.4}
     \item
-    \input{23.4.5.txt}
+    \ruletext{23.4.5}
     \item
-    \input{23.4.6.txt}
+    \ruletext{23.4.6}
     \end{enumerate}
 \item
-\input{23.5.txt}
+\ruletext{23.5}
 \end{enumerate}
 
 
@@ -1620,12 +1634,12 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 
 \begin{enumerate}
 \item
-\input{24.1.txt}
+\ruletext{24.1}
     \begin{enumerate}
     \item
-    \input{24.1.1.txt}
+    \ruletext{24.1.1}
     \item
-    \input{24.1.2.txt}
+    \ruletext{24.1.2}
     \end{enumerate}
 \end{enumerate}
 

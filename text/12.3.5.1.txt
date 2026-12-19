@@ -1,0 +1,11 @@
+Minden menet utolsó 10 másodpercében a passzivitásért kiosztott „gam-dzsom”
+figyelmeztetés az ellenfélnek kettő pontot jelent, de csak egy figyelmeztetés
+kerül regisztrálásra.
+
+Passzívitásnak a következők minősülnek:
+
+* kilépés
+
+* földre esés
+
+* menekülés, küzdelem elkerülése

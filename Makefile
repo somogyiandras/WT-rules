@@ -1,7 +1,12 @@
-pdfpages := octogon_on_platform.pdf octogon_on_floor.pdf octogon_on_floor_2_judges.pdf octogon_on_platform_2_judges.pdf octogon_mat.pdf
+FIGDIR := figures
+TEXTDIR := text
 
-szabalyok.pdf : szabalyok.tex $(pdfpages)
-	pdflatex szabalyok.tex
+svgfiles := $(wildcard $(FIGDIR)/*.svg)
+pdfpages := $(svgfiles:.svg=.pdf)
+textfiles := $(wildcard $(TEXTDIR)/*.txt)
 
-$(pdfpages): %.pdf : %.svg
-	inkscape --export-type pdf $^
+szabalyok.pdf: main.tex $(pdfpages) $(textfiles)
+	pdflatex -jobname=szabalyok main.tex
+
+$(pdfpages): $(FIGDIR)/%.pdf: $(FIGDIR)/%.svg
+	inkscape --export-type=pdf --export-filename=$@ $<
