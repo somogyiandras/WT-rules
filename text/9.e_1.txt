@@ -1,3 +1,1 @@
-The contestants on the day of competition:\\
-This is defined as those contestants listed to compete on the scheduled day by the Organizing Committee or the WT.
-
+A versenynapon induló versenyzők: Azok a versenyzők, akiket a Szervező Bizottság vagy a WT az adott napra versenyzésre beosztott.

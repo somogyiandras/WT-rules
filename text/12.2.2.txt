@@ -1,2 +1,1 @@
-Ponto(kat)t kell adni, ha az engedélyezett technika a
-fej pontot érő felületeit megfelelő erővel éri.
+Pont(ok) akkor ítélhető(k), ha engedélyezett technikát megfelelő erejű találattal hajtanak végre a fej pontszerző területére.

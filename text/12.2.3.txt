@@ -1,9 +1,1 @@
-Az ütések kivételével a technika megfelelőségét, az érintkezés erejét és
-a pontot érő felületekkel való megfelelő érintkezést (röviden a pontot
-érő találatot) az elektronikus pontozó rendszer (Protector \& Scoring
-System, PSS) határozza meg. A PSS által meghatározott találat
-vonatkozásában nem kérhető Azonnali Videó Visszajátszás (VR).
-
-Abban az esetben, amikor rúgás lett kivitelezve az ellenfél fejére, és
-a PSS nem rögzített pontot érő találatot, a Vezető Bíró kérhet VR-t a
-21. cikkely \ref{VR:CR} alpontja szerint.
+A technika érvényességét, a találat erejét és/vagy a pontszerző területtel való érvényes érintkezést - az ököltechnikák kivételével - az elektronikus pontozórendszer határozza meg. A PSS e döntései nem képezhetik az azonnali videó-visszajátszás tárgyát. Ha azonban az ellenfél fejére végrehajtott rúgásért nem kerül pont megítélésre, kizárólag a vezetőbíró kérhet azonnali videó-visszajátszást a 21.3.2. pont szerint.

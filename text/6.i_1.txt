@@ -1,16 +1,23 @@
-1.  In the tournament system, competition is founded on an individual basis. However, the team standing can also be determined by the sum of the individual standings according to the overall scoring method.
+1. Az egyéni versenyrendszerben a verseny alapja az egyéni részvétel. A csapatok helyezése azonban az egyéni helyezések összesítésével, az összesített pontozási módszer szerint is meghatározható.
 
-Team Standing
+A csapathelyezést az alábbi szempontok alapján számított összpontszám határozza meg:
 
-Team standing shall be decided by the total points based on the following criteria.
+- minden olyan versenyző után egy (1) pont, aki az általános mérlegelésen megfelelt és belépett a versenyterületre;
 
-* Basic one (1) point per each contestant who entered the competition area after passing the general weigh-in
-* One (1) point per each win (win by a bye included)
-* Additional one hundred and twenty (120) points per gold medal
-* Additional fifty (50) points per silver medal
-* Additional twenty (20) points per bronze medal
+- minden győzelem után egy (1) pont (beleértve az ellenfél nélküli továbbjutással szerzett győzelmet is);
 
-In case more than two (2) teams are tied in score, the rank shall be decided by 1) number of gold, silver and bronze medals won by the team in order, 2) number of participating contestants and 3) higher points in heavier weight categories.
+- minden aranyérem után további százhúsz (120) pont;
 
-2. In the team competition system, the outcome of each team competition is determined by the individual team results.
+- minden ezüstérem után további ötven (50) pont;
 
+- minden bronzérem után további húsz (20) pont.
+
+Ha kettőnél több csapat azonos pontszámmal rendelkezik, a sorrendet a következők alapján kell meghatározni:
+
+1) a csapat által szerzett arany-, ezüst- és bronzérmek száma ebben a sorrendben;
+
+2) a részt vevő versenyzők száma;
+
+3) a nehezebb súlycsoportokban szerzett magasabb pontszám.
+
+2. A csapatverseny-rendszerben az egyes csapatversenyek eredményét a csapattagok egyéni eredményei határozzák meg.

@@ -1,4 +1,1 @@
-The random weigh-in shall be conducted with plus 5\% tolerance of
-the contestant's weight category. Underweight shall not be subjected
-to random weigh-in.
-
+A szúrópróbaszerű mérlegelést a versenyző súlycsoportjának felső határához képest +5% tűréssel kell elvégezni. A súlycsoport alsó határánál kisebb tömeg a szúrópróbaszerű mérlegelés során nem vizsgálandó.

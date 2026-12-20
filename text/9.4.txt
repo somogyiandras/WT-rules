@@ -1,5 +1,1 @@
-General weigh-in shall be made once, however, one more weigh-in is
-granted within the time limit to any contestant who did not qualify
-the first time. Random weigh-in shall be made only once per
-contestant, and there will not be 2nd weighin.
-
+Az általános mérlegelést egyszer kell elvégezni; annak a versenyzőnek azonban, aki első alkalommal nem felel meg, az előírt időtartamon belül még egy mérlegelési lehetőséget kell biztosítani. A szúrópróbaszerű mérlegelést versenyzőnként csak egyszer kell elvégezni, második mérlegelésre nincs lehetőség.

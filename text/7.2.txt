@@ -1,5 +1,1 @@
-The duration of each round may be adjusted to 1 minute x 3 rounds, 1
-minute 30 seconds x 3 rounds, 2 minutes x 2 rounds or 5 minute x 1
-round (with 1 time out for 30 seconds to each contestant) upon the
-decision of the Technical Delegate for the pertinent championships.
-
+Az adott bajnokság Technikai Delegáltjának döntése alapján az egyes mérkőzések időtartama módosítható az alábbiak egyikére: 1 perc x 3 menet; 1 perc 30 másodperc x 3 menet; 2 perc x 2 menet; vagy 5 perc x 1 menet (versenyzőnként egy, 30 másodperces időkéréssel).

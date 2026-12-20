@@ -1,6 +1,1 @@
-The referee may pause a contest by declaring ``Kal-yeo'' (break) and
-resume the contest by the command of ``Kye-sok'' (continue). When the
-referee declares ``Kal-yeo'' the recorder should immediately stop the
-match time; when the referee declares ``Kye-sok'' the recorder should
-immediately restart the match time.
-
+A vezetőbíró a „Kal-yeo (stop)” vezényszóval megszakíthatja, a „Kye-sok (folytatás)” vezényszóval pedig folytathatja a mérkőzést. Amikor a vezetőbíró kimondja a „Kal-yeo” vezényszót, a időmérőnek azonnal meg kell állítania a mérkőzésidőt; amikor a vezetőbíró kimondja a „Kye-sok” vezényszót, a időmérőnek azonnal újra kell indítania a mérkőzésidőt.

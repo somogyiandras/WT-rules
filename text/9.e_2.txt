@@ -1,4 +1,1 @@
-A separate site for the weigh-in shall be installed for the male and
-female contestants. The gender of weigh-in officials should be the same
-as that of the contestants.
-
+A férfi és női versenyzők mérlegeléséhez külön helyiséget kell biztosítani. A mérlegelést végző tisztségviselők neme lehetőleg egyezzen meg a versenyzők nemével.

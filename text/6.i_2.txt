@@ -1,0 +1,1 @@
+A csapatverseny-rendszerben az egyes csapatversenyek eredményét a csapattagok egyéni eredményei határozzák meg.

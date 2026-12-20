@@ -1,5 +1,1 @@
-A WT Technikai Bizottsága a súlycsoportok, a nem és a korcsoportok
-figyelembevételével – azokat eltérő mértékben alkalmazva – határozza meg
-a PSS által meghatározott megfelelő erősség szintjét és érzékenységét.
-A műszaki delegált (Technical Delegate, TD) ha szükségesnek tartja,
-megváltoztathatja a PSS szintjét.
+A WT Technikai Bizottsága határozza meg a PSS szükséges találati erő- és érzékenységi szintjét, a súlycsoport, a nem és a korosztály figyelembevételével eltérő skálák alkalmazásával. Indokolt esetben a Technikai Delegált újrakalibrálhatja az érvényes találati erő szintjét.

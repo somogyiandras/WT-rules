@@ -1,2 +1,1 @@
-Under a three (3) corner judge setting, two or more judges shall be
-needed to confirm valid scoring.
+A forduló rúgásért adott további pontot érvényteleníteni kell, ha a PSS a forduló rúgást nem értékelte érvényes pontként.

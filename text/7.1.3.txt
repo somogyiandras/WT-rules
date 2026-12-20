@@ -1,8 +1,1 @@
-In the World Cup Team Championships, the duration of the contest
-shall be three rounds of four (4) minutes of 1st round, five (5)
-minutes of 2nd and 3rd round with a one (1) minute rest period
-between rounds. The 1st round shall be conducted based on
-traditional team match format for one (1) minute per contest and the
-2nd and the 3rd round shall be conducted for five (5) minutes based
-on tag-team match format.
-
+A Csapat Világbajnokságon a mérkőzés három menetből áll: az 1. menet négy (4) percig, a 2. és 3. menet öt-öt (5) percig tart, a menetek között egy (1) perc pihenőidővel. Az 1. menetet hagyományos csapatmérkőzés formájában kell lebonyolítani, mérkőzésenként egy (1) perces időtartammal; a 2. és 3. menetet pedig öt-öt (5) percig, váltócsapat-formában kell lebonyolítani.

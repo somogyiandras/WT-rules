@@ -1,0 +1,1 @@
+A nézői eredményjelzőkön a pontszám „Health Bar” vagy „Life Bar” formátumban is megjeleníthető.

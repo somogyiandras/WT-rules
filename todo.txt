@@ -12,3 +12,4 @@ a regisztrált pont: amit a PSS regisztrál
 
 A versenyterületek ábráin a monitorokat kisebbre tenni
 
+recorder: jegyző helyett időmérő

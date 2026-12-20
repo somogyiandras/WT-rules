@@ -1,2 +1,1 @@
-Ponto(kat)t kell adni, ha az érvényes technika a
-test pontot érő felületeit megfelelő erővel éri.
+Pont(ok) akkor ítélhető(k), ha engedélyezett technikát megfelelő erejű találattal hajtanak végre a törzs pontszerző területére.

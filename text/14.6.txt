@@ -1,5 +1,1 @@
-If the referee at the inspection desk or officials in the Field of Play
-determines, in consultation with the PSS technician, if necessary, that
-a contestant or coach has attempted to manipulate the sensitivity of PSS
-sensor(s) and/or inappropriately alter the PSS so as to affect its
-performance, the contestant shall be disqualified.
+Ha az ellenőrző asztal vezetőbírója vagy a versenytéren dolgozó tisztségviselők - szükség esetén a PSS technikussal egyeztetve - megállapítják, hogy a versenyző vagy az edző megkísérelte a PSS érzékelő(k) érzékenységének manipulálását és/vagy a PSS nem megfelelő módosítását annak működésének befolyásolása érdekében, a versenyzőt ki kell zárni.

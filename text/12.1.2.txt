@@ -1,1 +1,1 @@
-Fejen: A fejvédő alsó vonalától felfelé a teljes fej felülete.
+Fej: A fejvédő alsó vonala feletti teljes fejterület.

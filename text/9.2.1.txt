@@ -1,14 +1,11 @@
-The rate of selection for the random weigh-in shall be determined by
-the number of contestants in the weight category as following the
-criteria and subjects will be randomly selected by computerized
-system maximum two (2) hours before the start of the competition.
+A szúrópróbaszerű mérlegelésre kiválasztott versenyzők arányát a súlycsoportban induló versenyzők száma alapján, az alábbiak szerint kell meghatározni; a versenyzőket számítógépes rendszerrel, véletlenszerűen kell kiválasztani legfeljebb két (2) órával a verseny kezdete előtt.
 
-a) More than 32 athletes : 20\% of total
+\makebox[5cm][l]{a) 32-nél több versenyző}    : az összlétszám 20%-a
 
-b) 17-32 athletes : 6 athletes
+\makebox[5cm][l]{b) 17-32 versenyző}          : 6 versenyző
 
-c) 9-16 athletes : 4 athletes
+\makebox[5cm][l]{c) 9-16 versenyző}           : 4 versenyző
 
-d) 4-8 athletes : 2 athletes
+\makebox[5cm][l]{d) 4-8 versenyző}            : 2 versenyző
 
-e) Below 4 athletes : None
+\makebox[5cm][l]{e) 4-nél kevesebb versenyző} : nincs kiválasztás

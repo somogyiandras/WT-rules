@@ -1,1 +1,1 @@
-Testen: A védőfelszerelés kék, vagy piros területe.
+Törzs: A testvédő kék vagy piros színű területe.

@@ -1,0 +1,1 @@
+Ha a test és a fej pontozása a hozzájuk tartozó PSS-en keresztül történik, az kéztechnikák pontozása pedig érzékelős kesztyűvel működik, a mérkőzés egy (1) pontozóbíróval is lebonyolítható. A pontozóbíró valamennyi technikai cselekmény érvényességét és pontosságát megállapítja, és ennek megfelelően ítéli meg a pontokat.

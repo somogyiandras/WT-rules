@@ -1,6 +1,1 @@
-Scoring of valid point(s) shall be determined primarily using the
-electronic scoring system installed in Protector and Scoring Systems
-(PSS). Points awarded for punching techniques and additional points
-awarded for turning kicks shall be scored by judges using manual scoring
-devices. If PSS (Protector \& Scoring System) is not used, all scoring
-shall be determined by judges using manual scoring devices.
+Az érvényes pont(ok) megállapítása elsődlegesen a Protector and Scoring Systemben (PSS) alkalmazott elektronikus pontozórendszerrel történik. A kéztechnikáért járó pontoknál félautomatikus pontozási módszer alkalmazható, amelyben a PSS méri a találat erejét, a pontozóbírók pedig kézi pontozóeszközökkel értékelik a technika pontosságát és ítélik meg a pontot. A törzsre és fejre szerzett pontok esetén, amikor a találatot a PSS érzékeli, a forduló rúgásért járó további pontokat a pontozóbírók kézi pontozóeszközökkel ítélik meg. Ha nem alkalmaznak PSS-t (Protector \& Scoring System), beleértve a törzsre, fejre és ököllel végrehajtott technikákat azokon a területeken, ahol a PSS nem alkalmazható, valamennyi pontot a pontozóbírók kézi pontozóeszközökkel állapítják meg.

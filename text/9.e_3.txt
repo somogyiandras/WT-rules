@@ -1,4 +1,1 @@
-Disqualification during the weigh-in:\\
-When a contestant is disqualified at the weigh-in, the contestant shall
-not be awarded any ranking points.
-
+Kizárás a mérlegelés során: Ha egy versenyzőt a mérlegelésen kizárnak, a versenyző nem kaphat ranglistapontot.
