@@ -1,2 +1,1 @@
-If the high value points are same, the contestant who received higher
-number of hits registered by the PSS.
+Ha egyik versenyző sem szerzett pontot a PSS révén, az a versenyző élvez előnyt, akinek a PSS több pontot nem érő találatát rögzítette.

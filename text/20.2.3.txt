@@ -1,5 +1,1 @@
-Roles: CSB shall assist TD in competitions and technical matters and
-ensure the competitions are held in accordance with the schedule. CSB
-shall evaluate the performances of Review Jury and refereeing officials.
-CSB shall also concurrently act as the Extraordinary Sanctions Committee
-during competition with regard to competition management matters.
+Feladatok: A CSB segíti a TD-t a versenyekkel és technikai kérdésekkel kapcsolatban, és biztosítja, hogy a versenyek az időrendnek megfelelően kerüljenek lebonyolításra. A CSB értékeli a videózsűri és a bírói tisztségviselők teljesítményét. A CSB a verseny ideje alatt a versenyszervezéssel kapcsolatos ügyekben egyidejűleg Rendkívüli Szankciós Bizottságként is eljár.

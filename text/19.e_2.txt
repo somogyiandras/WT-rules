@@ -1,25 +1,5 @@
-The situation which warrants suspending the match beyond the
-above-prescribed procedures shall be treated as follows.
-
-\begin{enumerate}
-\def\labelenumi{\roman{enumi}.}
-\item
-  When uncontrollable circumstances require suspension of the match, the
-  referee shall suspend the match and follow the directives of the
-  Technical Delegate.
-\item
-  If the match is suspended after the completion of the second round,
-  the outcome shall be determined according to the match score at the
-  time of suspension.
-
-    \begin{itemize}
-    \tightlist
-    \item
-    In case of best of three (3) System, if the match is suspended, the outcome shall be determined by the point scored before the suspension occurred in pertinent Round in case of Round 1 or Round 3 of the contest. If points are tied, the winner shall be decided according to the criteria of superiority. In case of the occurrence during Round 2, the winner shall be decided upon decision of Round 1.
-    \end{itemize}
-
-\item
-  If the match is suspended before the conclusion of the second round, a
-  rematch shall, in principle, be conducted and shall be held in three
-  rounds.
-\end{enumerate}
+Azokat a helyzeteket, amelyek a mérkőzésnek a fent előírt eljárásokon túlmenő megszakítását indokolják, az alábbiak szerint kell kezelni.
+i. Ha ellenőrizhetetlen körülmények miatt szükséges a mérkőzés megszakítása, a vezetőbíró megszakítja a mérkőzést, és a Technikai Delegált utasításait követi.
+ii. Ha a mérkőzést a második menet befejezése után szakítják meg, az eredményt a megszakítás időpontjában fennálló mérkőzésállás alapján kell meghatározni.
+- A három menetből kettőt megnyerő rendszerben: ha a mérkőzést az 1. vagy 3. menetben szakítják meg, az eredményt az adott menetben a megszakítás előtt szerzett pontok alapján kell meghatározni. Ha a pontszám döntetlen, a győztest a fölényességi szempontok alapján kell meghatározni. Ha a megszakítás a 2. menetben történik, a győztest az 1. menet eredménye alapján kell meghatározni.
+iii. Ha a mérkőzést a második menet befejezése előtt szakítják meg, főszabály szerint új mérkőzést kell rendezni, három menetben.

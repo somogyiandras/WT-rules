@@ -1,4 +1,1 @@
-When a contestant who has been knocked down cannot
-demonstrate the will to resume the contest by the count of ``Yeo-dul
-(eight)'', the referee shall announce the other contestant winner by
-RSC(Referee Stops Contest).
+Ha a leütött versenyző „Yeo-dul (nyolc)” számolásig nem képes kifejezni a mérkőzés folytatására irányuló akaratát, a vezetőbíró a másik versenyzőt RSC (a mérkőzés vezetőbíró általi leállítása) döntéssel győztesnek hirdeti.

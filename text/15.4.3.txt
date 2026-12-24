@@ -1,2 +1,1 @@
-If number of hits registered by the PSS is
-tied, the contestant who won more rounds in first three rounds
+Ha a PSS által rögzített találatok száma azonos, az a versenyző élvez előnyt, aki az első három menetből több menetet nyert meg.

@@ -1,2 +1,1 @@
-If points are tied, the winner shall be decided according to
-criteria of superiority.
+Ha a pontszám döntetlen, a győztest a fölényességi szempontok alapján kell meghatározni.

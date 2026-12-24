@@ -1,4 +1,4 @@
-In the case of a successful appeal, the Competition Supervisory Board
-may investigate the contest at the end of the competition day and take
-disciplinary action against the concerned refereeing officials, if
-necessary.
+Ha a bírói tisztségviselők vagy a pontozórendszer kezelői a versenyző azonosításában, illetve a pontszám számításában egyértelmű hibás döntést hoznak, különösen az alábbi esetekben:
+- a rendszerkezelő által rögzített pont vagy „Gam-jeom”;
+- a versenyzők vezetőbíró általi téves azonosítása,
+bármely bírói tisztségviselő a menet során bármikor IVR-felülvizsgálatot kérhet, és a döntést helyesbíteni kell.

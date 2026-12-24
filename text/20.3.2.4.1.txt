@@ -1,3 +1,1 @@
-TA shall keep monitoring scoreboard during the contest if the
-scoring, penalties and timing are correctly publicized, and immediately
-notify the referee of any problematic issue in this regard.
+A TA a mérkőzés alatt folyamatosan figyeli az eredményjelzőt annak ellenőrzésére, hogy a pontok, büntetések és az idő megfelelően kerülnek-e megjelenítésre, és az ezzel kapcsolatos problémáról azonnal értesíti a vezetőbírót.

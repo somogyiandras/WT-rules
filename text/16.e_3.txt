@@ -1,4 +1,2 @@
-Win by withdrawal: The winner is determined by withdrawal of the
-opponent.\\
-- When a contestant withdraws from the match due to injury or other reasons\\
-- When the coach throws a towel into the court to signify forfeiture of the match
+Győzelem pontkülönbséggel: Ha a 2. menet befejezésekor és/vagy a 3. menet bármely időpontjában húsz (20) pont különbség van a két versenyző között, a vezetőbíró leállítja a mérkőzést, és pontkülönbséggel győztest hirdet. Felnőtt korosztályban a versenykiírás szerint az elődöntőkben és döntőkben a pontkülönbséggel történő győzelem nem alkalmazható.
+i. A három menetből kettőt megnyerő rendszerben, ha valamely menetben tizenöt (15) pont különbség van a két versenyző között, a vezetőbíró leállítja a mérkőzést, és az adott menet győztesét pontkülönbséggel hirdeti ki. Felnőtt korosztályban a versenykiírás szerint az elődöntőkben és döntőkben az adott menetre vonatkozó pontkülönbség nem alkalmazható.

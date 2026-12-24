@@ -6,7 +6,7 @@ pdfpages := $(svgfiles:.svg=.pdf)
 textfiles := $(wildcard $(TEXTDIR)/*.txt)
 
 szabalyok.pdf: main.tex $(pdfpages) $(textfiles)
-	pdflatex -jobname=szabalyok main.tex
+	latexmk -lualatex -jobname=szabalyok main.tex
 
 $(pdfpages): $(FIGDIR)/%.pdf: $(FIGDIR)/%.svg
 	inkscape --export-type=pdf --export-filename=$@ $<

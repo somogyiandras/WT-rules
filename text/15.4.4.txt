@@ -1,2 +1,1 @@
-If number of round won is tied, the contestant who received less numbers of
-a ``Gam-jeom'' during all four rounds
+Ha a megnyert menetek száma azonos, az a versenyző élvez előnyt, aki a négy menet során kevesebb „Gam-jeom” büntetést kapott.

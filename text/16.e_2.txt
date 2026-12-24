@@ -1,6 +1,2 @@
-Win by point gap: In case of twenty (20) points difference between two
-athletes at the time of the completion of 2nd round and/or at any time
-during the 3rd round, the referee shall stop the contest and shall
-declare the winner by point gap. Win by point gap shall not be applied
-in semi- finals \& finals in senior division by the outline of
-tournament.
+Győzelem végeredménnyel: A mérkőzés pontszáma a három menet pontjainak összege. A magasabb összpontszámot elérő versenyzőt kell győztesnek nyilvánítani.
+i. A három menetből kettőt megnyerő rendszerben a mérkőzés eredménye a három menetből megnyert menetek számának összege. A több menetet megnyerő versenyzőt kell győztesnek nyilvánítani.

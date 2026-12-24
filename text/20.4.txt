@@ -1,3 +1,1 @@
-Recorders: The recorder shall time the contest, periods of time-out,
-and suspensions, and also shall record and publicize the awarded points,
-and/or penalties.
+Jegyzők: A jegyző méri a mérkőzés, az időkérések és a megszakítások idejét, továbbá rögzíti és közzéteszi a megítélt pontokat és/vagy büntetéseket.

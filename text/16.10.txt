@@ -1,0 +1,6 @@
+10. A három menetből kettőt megnyerő rendszerben a mérkőzés eredményét az alábbi döntések határozzák meg:
+① 16.1 Győzelem a mérkőzés vezetőbíró általi leállításával (RSC)
+② 16.2 Győzelem végeredménnyel (PTF)
+③ 16.6 Győzelem visszalépéssel (WDR)
+④ 16.7 Győzelem kizárással (DSQ)
+⑤ 16.9 Győzelem sportszerűtlen magatartás miatti kizárással (DQB)

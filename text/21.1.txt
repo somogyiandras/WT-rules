@@ -1,4 +1,7 @@
-In case there is an objection to a judgment of the refereeing officials
-during the contest, the coach of a team can make a request to the center
-referee for an immediate review of the video replay. The coach can only
-request video replay for followings;
+Ha a mérkőzés során kifogás merül fel a bírói tisztségviselők döntésével szemben, a csapat edzője azonnali videó-visszajátszás felülvizsgálatát kérheti a vezetőbírótól. Az edző kizárólag az alábbi esetekben kérhet videó-visszajátszást:
+i) az ellenféllel szembeni büntetés elesésért, a határvonal átlépéséért, a „Kal-yeo” utáni támadásért vagy a földre került ellenfél megtámadásáért;
+ii) technikai pont;
+iii) a saját versenyzővel szemben megítélt bármely büntetés;
+iv) ha a vezetőbíró elmulasztotta érvényteleníteni a tiltott cselekményért megítélt „Gam-jeom” után szerzett pontot/pontokat;
+v) ha a pontozóbíró tévesen azonosította az ököllel támadó versenyzőt;
+vi) pontot nem eredményező fejrúgás, kizárólag akkor, ha fej PSS nincs használatban.

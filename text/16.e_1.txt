@@ -1,14 +1,6 @@
-Referee Stops Contest:\\
- The referee declares RSC in the following situations:
-
-  i. if a contestant has been knocked down by an opponent's legitimate
-  technique and cannot resume the contest by the count of ``Yeo-dul'';
-  or if the referee determines the contestant is not able to resume the
-  competition regardless of the progress of counting;
-
-  ii. if a contestant disregards the referee's command to continue the match
-  three times;
-
-  iii. if the referee recognizes the need to stop the match to protect a contestant's safety;
-
-  iv. when the Commission Doctor determines that the match should be stopped due to a contestant's injury;
+A mérkőzés vezetőbíró általi leállítása: A vezetőbíró az alábbi esetekben RSC döntést hoz:
+i. ha a versenyzőt az ellenfél szabályos technikája leüti, és a „Yeo-dul” számolásig nem képes folytatni a mérkőzést; vagy ha a vezetőbíró a számolás állásától függetlenül úgy ítéli meg, hogy a versenyző nem képes folytatni a mérkőzést;
+ii. ha a versenyző három alkalommal figyelmen kívül hagyja a vezetőbíró mérkőzés folytatására vonatkozó utasítását;
+iii. ha a vezetőbíró a versenyző biztonságának védelme érdekében szükségesnek ítéli a mérkőzés leállítását;
+iv. ha a megbízott orvos a versenyző sérülése miatt a mérkőzés leállítását szükségesnek ítéli;
+v. RSC-helyzet kialakulásakor és/vagy ha a versenyző sérülése befolyásolja a döntést, a TD/CSB-k a döntést bármikor felülvizsgálhatják.

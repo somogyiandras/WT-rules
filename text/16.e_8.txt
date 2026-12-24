@@ -1,0 +1,8 @@
+A három menetből kettőt megnyerő rendszerben a döntéseket a 16. cikkely eljárása szerint kell meghozni:
+- 16.1 Győzelem a mérkőzés vezetőbíró általi leállításával (RSC)
+- 16.2 Győzelem végeredménnyel (PTF)
+- 16.6 Győzelem visszalépéssel (WDR)
+- 16.7 Győzelem kizárással (DSQ)
+- 16.9 Győzelem sportszerűtlen magatartás miatti kizárással (DQB)
+i) A 16.2. Győzelem végeredménnyel (PTF) esetén a mérkőzés eredménye a három menetből megnyert menetek számának összege.
+ii) A 16.3. Győzelem pontkülönbséggel (PTG) esetén, ha valamely menetben tizenkét (12) pont különbség van a két versenyző között, a vezetőbíró leállítja a mérkőzést, és az adott menet győztesét pontkülönbséggel hirdeti ki. Felnőtt korosztályban a versenykiírás szerint az elődöntőkben és döntőkben az adott menetre vonatkozó pontkülönbség nem alkalmazható.

@@ -1,4 +1,1 @@
-If none of the contestant received a point by a punch or both
-contestants received a point by a punch each in the golden round, the
-contestant who achieved a higher number of hits registered by the PSS
-during the golden round.
+Ha az Aranymenetben egyik versenyző sem szerzett pontot ökölütéssel, vagy mindkét versenyző egy-egy pontot szerzett ökölütéssel, az a versenyző élvez előnyt, akinek az Aranymenet során a PSS által rögzített találatainak száma magasabb.

@@ -1,13 +1,6 @@
-In the last five (5) seconds of any Round, the Center Referee may
-request for IVR review to check the possible Gam-jeom penalties for the
-following actions:
-
-- Falling down
-
-- Crossing the boundary line
-
-- Attack after Kal-yeo
-
-- Attack the fallen opponent
-
-Any points scored after Prohibited Act will be invalidated.
+Bármely menet utolsó öt (5) másodpercében a vezetőbíró IVR-felülvizsgálatot kérhet az alábbi cselekmények miatt esetlegesen megítélendő „Gam-jeom” büntetés ellenőrzésére:
+- elesés;
+- a határvonal átlépése;
+- támadás a „Kal-yeo” után;
+- a földre került ellenfél megtámadása.
+* A tiltott cselekmény után szerzett valamennyi pontot érvényteleníteni kell.

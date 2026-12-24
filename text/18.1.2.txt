@@ -1,4 +1,1 @@
-The referee shall first check the status of the downed contestant and count
-aloud from ``Ha-nah (one)'' up to ``Yeol (ten)'' at one second intervals
-towards the downed contestant, making hand signals indicating the
-passage of time.
+A vezetőbíró először ellenőrzi a földre került versenyző állapotát, majd egy másodperces időközönként hangosan számol „Ha-nah (egy)”-től „Yeol (tíz)”-ig a földre került versenyző felé, az idő múlását kézjelekkel is mutatva.

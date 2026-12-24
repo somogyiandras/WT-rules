@@ -1,3 +1,6 @@
-After review of the instant video replay, the Review Jury shall inform
-the center referee of the final decision within thirty (30) seconds
-after receiving the request.
+A videó-visszajátszástól függetlenül a csapat edzője technikai kártyát használhat Technikai Felülvizsgálati Kérelem benyújtására, amellyel bármely menetben azonnal kérheti a vezetőbírótól valamely probléma rendezését. Ha azonban a videózsűri megállapítja, hogy a kifogásolt ügyben nem történt hiba, a kérelmező edző versenyzője „Gam-jeom” büntetést kap. Ebben az esetben a technikai kártyát az eredménytől függetlenül vissza kell adni az edzőnek, és ismét felhasználható. Az edző az alábbi esetekben kérhet Technikai Felülvizsgálatot:
+i. bármely mechanikai meghibásodás vagy időmérési hiba;
+ii. PSS mechanikai meghibásodására vonatkozó kifogás;
+iii. ha a vezetőbíró elmulasztotta érvényteleníteni a tiltott cselekményért megítélt „Gam-jeom” után szerzett pontot/pontokat;
+iv. ha a rendszerkezelő tévesen rögzíti a vezetőbíró „Gam-jeom”-ra vagy érvényes pontokra vonatkozó döntését;
+v. a 21.8. pont alá tartozó esetek.

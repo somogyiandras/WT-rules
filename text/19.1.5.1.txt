@@ -1,6 +1,1 @@
-In case of best of three (3) System: If both contestants are
-knocked down and are unable to continue the contest after one minute at
-the Round 1 or Round 3, the winner shall be determined by the points
-scored before the injuries occurred in the pertinent Round. If this
-occurs during the Round 2, the winner shall be determined by the
-decision of the Round 1.
+A három menetből kettőt megnyerő rendszerben: Ha mindkét versenyző leütésre kerül, és az 1. vagy 3. menetben egy perc elteltével egyikük sem képes folytatni a mérkőzést, a győztest az adott menetben a sérülések bekövetkezése előtt szerzett pontok alapján kell meghatározni. Ha ez a 2. menetben történik, a győztest az 1. menet eredménye alapján kell meghatározni.

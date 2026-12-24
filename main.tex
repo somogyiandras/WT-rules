@@ -6,13 +6,15 @@
 \usepackage{amsmath,amssymb}
 \setcounter{secnumdepth}{5}
 \usepackage{iftex}
-\usepackage[T1]{fontenc}
 \usepackage[utf8]{inputenc}
 \usepackage{textcomp} % provide euro and other symbols
-\usepackage[T1]{fontenc}
 \usepackage[]{fontawesome}
 \usepackage{geometry}
 
+% Font options
+\usepackage{fontspec}
+%\setmainfont{computermodern}
+\addfontfeature{Proportional}
 
 % Use upquote if available, for straight quotes in verbatim environments
 \IfFileExists{upquote.sty}{\usepackage{upquote}}{}
@@ -47,8 +49,8 @@
 
 
 % import textfiles from folder
-\newcommand{\textdir}{text}
-\newcommand{\ruletext}[1]{\input{\textdir/#1.txt}}
+\newcommand{\wtrulesTextdir}{text}
+\newcommand{\ruletext}[1]{\input{\wtrulesTextdir/#1.txt}}
 
 % section headers
 \titlespacing{\chapter}{0pt}{0pt}{0pt}
@@ -57,8 +59,8 @@
   [hang]
   {\normalfont\sffamily\Large\color{white}}
   {}
-  {0.5ex}
-  {\colorbox{SteelBlue}{\makebox[5em][l]{\thechapter. cikkely} \makebox[\textwidth - 5em][l]{#1} }}  
+  {0.2ex}
+  {\colorbox{SteelBlue}{\makebox[5em][l]{\thechapter. cikkely} \makebox[\textwidth - 6em-3pt][l]{#1} }}  
   %{\colorbox{RoyalBlue}{%
   %  \begin{tabular}{ p{11em} p{\textwidth - 10em} }
   %    Article \thechapter & #1 \\
@@ -133,11 +135,9 @@
 
 \tableofcontents
 
-
 \chapter{Cél}
 
 \begin{enumerate}
-\tightlist
 \item
 \ruletext{1.1}
 \end{enumerate}
@@ -204,7 +204,6 @@
 \item
 \ruletext{3.3}
   \begin{enumerate}
-  \tightlist
   \item
   \ruletext{3.3.1}
   \item
@@ -1011,6 +1010,8 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
     \ruletext{15.5.3}
     \item
     \ruletext{15.5.4}
+    \item
+    \ruletext{15.5.5}
     \end{enumerate}
 \end{enumerate}
 
@@ -1020,9 +1021,9 @@ Versenyzők maximális száma & 2 & 2 & 4 & 3 & 4 & 3 & 4 (Maximum 2 férfi és 
 \ruletext{15.e_1}
 \section*{(Magyarázat \#2)}
 \ruletext{15.e_2}
-\section*{(Irányelv)}
+\section*{(Bírói iránymutatás)}
 \ruletext{15.e_3}
-\section*{(Irányelv for the best of three (3) system)}
+\section*{(Bírói iránymutatás a három menetből kettőt megnyerő rendszerhez)}
 \ruletext{15.e_4}
 \end{expl}
 
@@ -1130,18 +1131,18 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 \begin{expl}
 \section*{(Magyarázat \#1)}
 \ruletext{18.e_1}
-\section*{(Irányelv)}
-\ruletext{10.e_2}
+\section*{(Bírói iránymutatás)}
+\ruletext{18.i_1}
 \section*{(Magyarázat \#2)}
-\ruletext{18.e_3}
+\ruletext{18.e_2}
 \section*{(Magyarázat \#3)}
-\ruletext{18.e_4}
+\ruletext{18.e_3}
 \section*{(Magyarázat \#4)}
-\ruletext{18.e_5}
+\ruletext{18.e_4}
 \section*{(Magyarázat \#5)}
-\ruletext{18.e_6}
-\section*{(Irányelv)}
-\ruletext{18.e_7}
+\ruletext{18.e_5}
+\section*{(Bírói iránymutatás)}
+\ruletext{18.i_2}
 \end{expl}
 
 
@@ -1293,11 +1294,11 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 \section*{(Magyarázat \#1)}
 \ruletext{20.e_1}
 \section*{(Értelmezés)}
-\ruletext{20.e_2}
+\ruletext{20.i_1}
 \section*{(Értelmezés)}
-\ruletext{20.e_3}
-\section*{(Irányelv)}
-\ruletext{20.e_4}
+\ruletext{20.i_2}
+\section*{(Bírói iránymutatás)}
+\ruletext{20.i_3}
 \end{expl}
 
 
@@ -1306,24 +1307,6 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 \begin{enumerate}
 \item
 \ruletext{21.1}
-    \begin{enumerate}
-    \def\labelenumii{\roman{enumii})}
-    \tightlist
-    \item
-    \ruletext{21.1.1}
-    \item
-    \ruletext{21.1.2}
-    \item
-    \ruletext{21.1.3}
-    \item
-    \ruletext{21.1.4}
-    \item
-    \ruletext{21.1.5}
-    \item
-    \ruletext{21.1.6}
-    \item
-    \ruletext{21.1.7}
-    \end{enumerate}
 \item
 \ruletext{21.2}
 \item
@@ -1344,49 +1327,51 @@ Leütésnek nevezzük, amikor egy versenyző szabályos technikáját követően
 \ruletext{21.6}
 \item
 \ruletext{21.7}
-    \begin{enumerate}
-    \item
-    \ruletext{21.7.1}
-    \end{enumerate}
 \item
 \ruletext{21.8}
+    \begin{enumerate}
+    \item
+    \ruletext{21.8.1}
+    \end{enumerate}
 \item
 \ruletext{21.9}
 \item
 \ruletext{21.10}
+\item
+\ruletext{21.11}
     \begin{enumerate}
     \item
-    \ruletext{21.10.1}
+    \ruletext{21.11.1}
     \item
-    \ruletext{21.10.2}
+    \ruletext{21.11.2}
     \item
-    \ruletext{21.10.3}
+    \ruletext{21.11.3}
     \item
-    \ruletext{21.10.4}
+    \ruletext{21.11.4}
     \item
-    \ruletext{21.10.5}
+    \ruletext{21.11.5}
         \begin{enumerate}
         \item
-        \ruletext{21.10.5.1}
+        \ruletext{21.11.5.1}
         \item
-        \ruletext{21.10.5.2}
+        \ruletext{21.11.5.2}
         \item
-        \ruletext{21.10.5.3}
+        \ruletext{21.11.5.3}
         \item
-        \ruletext{21.10.5.4}
+        \ruletext{21.11.5.4}
         \item
-        \ruletext{21.10.5.5}
+        \ruletext{21.11.5.5}
         \item
-        \ruletext{21.10.5.6}
+        \ruletext{21.11.5.6}
         \item
-        \ruletext{21.10.5.7}
+        \ruletext{21.11.5.7}
             \begin{enumerate}
             \item
-            \ruletext{21.10.5.7.1}
+            \ruletext{21.11.5.7.1}
             \item
-            \ruletext{21.10.5.7.2}
+            \ruletext{21.11.5.7.2}
             \item
-            \ruletext{21.10.5.7.3}
+            \ruletext{21.11.5.7.3}
             \end{enumerate}
         \end{enumerate}
     \end{enumerate}

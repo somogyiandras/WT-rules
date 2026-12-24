@@ -1,12 +1,15 @@
-1) When a round is to be decided by superiority, the referee shall declare
-``Woo-se-girok (Record Superiority)''.
+1) Ha egy menetet "Superiority" döntéssel kell eldönteni, a vezetőbíró kiadja a „Woo-se-girok (fölényesség rögzítése)” vezényszót.
 
-2) Upon the referee's declaration, the judges declare the winner simultaneously after the Referee's count of three (3) by using round winner hand signal facing the head table.
+2) A vezetőbíró vezényszavára a pontozóbírók a vezetőbíró háromig (3) történő számolása után egyszerre jelzik a győztest a menetgyőztes kézjelével, a vezetőasztal felé fordulva.
 
-3) In case of two (2) corner judges, winner shall be decided by referee and two (2) corner judges.
+a) Egy (1) pontozóbíró alkalmazása esetén a győztesről a vezetőbíró, a videózsűri és az egy (1) pontozóbíró dönt.
 
-4) In case of three (3) corner judges, winner shall be decided by three (3) corner judges except referee.
+b) Két (2) pontozóbíró alkalmazása esetén a győztesről a vezetőbíró és a két (2) pontozóbíró dönt.
 
-5) The Review Jury shall record the final result, and declare to Operator the round winner.
+c) Három (3) pontozóbíró alkalmazása esetén a győztesről a három (3) pontozóbíró dönt, a vezetőbíró részvétele nélkül.
 
-6) Upon declaration of winner, the referee shall declare the round or match winner.
+3) A videózsűri rögzíti a végleges eredményt, és közli az operátorral a menet győztesét.
+
+4) A győztes meghatározását követően a vezetőbíró kihirdeti a menet vagy a mérkőzés győztesét.
+
+

@@ -1,4 +1,1 @@
-The referee shall allow the contestant one minute to receive first
-aid by the commission doctor; the referee may allow team doctor to treat
-first aid if the commission doctor is not available or if it is deemed
-necessary.
+A vezetőbíró egy percet engedélyez a versenyző számára, hogy a megbízott orvostól elsősegélyt kapjon. Ha a megbízott orvos nem áll rendelkezésre, vagy a vezetőbíró ezt szükségesnek ítéli, engedélyezheti a csapatorvosnak az elsősegélynyújtást.

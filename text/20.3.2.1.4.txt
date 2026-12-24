@@ -1,8 +1,1 @@
-In principle, the center referee shall not award points.
-However, if one of the corner judges raises his/her hand because a point
-was not scored, then the center referee will convene a meeting with the
-judges. If it was found that two corner judges request for change of the
-judgment, the referee must accept and correct the judgment (in case of 1
-referee + 3 judges). In a two corner judge setting, the result of the
-scoring can be revised when two persons among two judges and the referee
-agree to do so.
+Főszabály szerint a vezetőbíró nem ítél meg pontot. Ha azonban valamelyik pontozóbíró azért emeli fel a kezét, mert egy pontot nem rögzítettek, a vezetőbíró megbeszélést hív össze a pontozóbírókkal. Ha megállapítják, hogy két pontozóbíró a döntés módosítását kéri, a vezetőbírónak ezt el kell fogadnia és a döntést helyesbítenie kell (1 vezetőbíró + 3 pontozóbíró esetén). Két pontozóbíró alkalmazása esetén a pontozási eredmény akkor módosítható, ha a két pontozóbíró és a vezetőbíró közül ketten egyetértenek a módosítással.
