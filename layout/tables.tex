@@ -29,3 +29,62 @@
 \ExplSyntaxOff
 
 \newcolumntype{W}{>{\collectcell\weightclass}l<{\endcollectcell}}
+
+\ExplSyntaxOn
+\tl_new:N \l_wt_weight_rows_tl
+
+% A kétjegyű súlyhatárok közül az ötvenesek elé kell „az”.
+\cs_new:Npn \wt_weight_article:n #1
+  { \int_compare:nTF { 50 <= #1 < 60 } {az} {a} }
+
+% Egy oszloppár. Az első sorban az alsó, az utolsóban a felső határ üres.
+\cs_new_protected:Npn \wt_weight_pair:nn #1#2
+  {
+    \tl_if_empty:nTF {#2}
+      { \tl_put_right:Nn \l_wt_weight_rows_tl { +#1 & #1\nobreakspace kg~felett } }
+      {
+        \tl_put_right:Nn \l_wt_weight_rows_tl { -#2 & }
+        \tl_if_empty:nTF {#1}
+          { \tl_put_right:Nn \l_wt_weight_rows_tl { Nem~ } }
+          { \tl_put_right:Nn \l_wt_weight_rows_tl { #1\nobreakspace kg~felett~és~nem~ } }
+        \tl_put_right:Nn \l_wt_weight_rows_tl
+          { haladja~meg~\wt_weight_article:n {#2}~#2\nobreakspace kg-ot }
+      }
+  }
+
+% A listán kívüli (0 és n+1) index üres értéket ad.
+\cs_new_protected:Npn \wt_weight_cells:nn #1#2
+  {
+    \exp_args:Nee \wt_weight_pair:nn
+      { \clist_item:nn {#1} {#2-1} }
+      { \clist_item:nn {#1} {#2} }
+  }
+
+% Két egyforma hosszú, növekvő lista, egész kg-ban.
+\NewDocumentCommand{\weighttable}{mm}
+  {
+    \group_begin:
+    \int_compare:nTF { 0 < \clist_count:n {#1} = \clist_count:n {#2} }
+      {
+        % A tabularx többször méretez, ezért előre összeállítjuk a sorokat.
+        \tl_clear:N \l_wt_weight_rows_tl
+        \int_step_inline:nn { \clist_count:n {#1} + 1 }
+          {
+            \wt_weight_cells:nn {#1} {##1}
+            \tl_put_right:Nn \l_wt_weight_rows_tl { & }
+            \wt_weight_cells:nn {#2} {##1}
+            \tl_put_right:Nn \l_wt_weight_rows_tl { \\ \hline }
+          }
+        \fullwidthtable{
+          \begin{tabularx}{\textwidth}{|W|Y|W|Y|}
+            \hline
+            \multicolumn{2}{|l|}{Férfiak} & \multicolumn{2}{l|}{Nők} \\
+            \hline
+            \tl_use:N \l_wt_weight_rows_tl
+          \end{tabularx}
+        }
+      }
+      { \PackageError{wt-rules}{Hibas~sulycsoportlistak}{Ket~azonos~hosszu,~nem~ures~lista~kell.} }
+    \group_end:
+  }
+\ExplSyntaxOff

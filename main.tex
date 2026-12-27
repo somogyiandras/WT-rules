@@ -12,6 +12,7 @@
 
 % Font options
 \usepackage{fontspec}
+\usepackage[provide=*,hungarian]{babel}
 
 \setmainfont{Inter}[
     Path           = fonts/Inter/,
@@ -344,199 +345,41 @@
 
   \begin{enumerate}
   \item 8 férfi és női súlycsoport
-    \fullwidthtable{%
-      \begin{tabularx}{\textwidth}{|W|Y|l|Y|}
-        \hline
-        \multicolumn{2}{|l|}{Férfiak} &
-        \multicolumn{2}{l|}{Nők} \\
-        \hline
-         -54 & Nem haladja meg a 54 kg-ot &
-         -46 & Nem haladja meg a 46 kg-ot \\
-         \hline
-         -58 & 54 kg felett és nem haladja meg a 58 kg-ot &
-         -49 & 46 kg felett és nem haladja meg a 49 kg-ot \\
-         \hline
-         -63 & 58 kg felett és nem haladja meg a 63 kg-ot &
-         -53 & 49 kg felett és nem haladja meg az 53 kg-ot \\
-         \hline
-         -68 & 63 kg felett és nem haladja meg a 68 kg-ot &
-         -57 & 53 kg felett és nem haladja meg az 57 kg-ot \\
-         \hline
-         -74 & 68 kg felett és nem haladja meg a 74 kg-ot &
-         -62 & 57 kg felett és nem haladja meg a 62 kg-ot \\
-         \hline
-         -80 & 74 kg felett és nem haladja meg a 80 kg-ot &
-         -67 & 62 kg felett és nem haladja meg a 67 kg-ot \\
-         \hline
-         -87 & 80 kg felett és nem haladja meg a 87 kg-ot &
-         -73 & 67 kg felett és nem haladja meg a 73 kg-ot \\
-         \hline
-         +87 & 87 kg felett &
-         +73 & 73 kg felett \\
-         \hline%
-      \end{tabularx}%
-    }
+    \weighttable
+      {54, 58, 63, 68, 74, 80, 87}
+      {46, 49, 53, 57, 62, 67, 73}
 
   \item 6 férfi és női súlycsoport
-    \fullwidthtable{%
-      \begin{tabularx}{\textwidth}{|l|Y|l|Y|}
-        \hline
-        \multicolumn{2}{|l|}{Férfiak} &
-        \multicolumn{2}{l|}{Nők} \\
-        \hline
-        -54 & Nem haladja meg a 54 kg-ot &
-        $-$46 kg & Nem haladja meg a 46 kg-ot \\
-        \hline
-        $-$60 kg & 54 kg felett és nem haladja meg a 60 kg-ot &
-        $-$51 kg & 46 kg felett és nem haladja meg az 51 kg-ot \\
-        \hline
-        $-$67 kg & 60 kg felett és nem haladja meg a 67 kg-ot &
-        $-$57 kg & 51 kg felett és nem haladja meg a 57 kg-ot \\
-        \hline
-        $-$74 kg & 67 kg felett és nem haladja meg a 74 kg-ot &
-        $-$63 kg & 57 kg felett és nem haladja meg a 63 kg-ot \\
-        \hline
-        $-$82 kg & 74 kg felett és nem haladja meg a 82 kg-ot &
-        $-$70 kg & 63 kg felett és nem haladja meg a 70 kg-ot \\
-        \hline
-        +82 kg & 82 kg felett &
-        +70 kg & 70 kg felett \\
-        \hline
-      \end{tabularx}%
-    }
+    \weighttable
+      {54, 60, 67, 74, 82}
+      {46, 51, 57, 63, 70}
   \end{enumerate}
 
 \item
 \ruletext{5.2}
-\fullwidthtable{%
-  \begin{tabularx}{\textwidth}{|l|Y|l|Y|}
-    \hline
-    \multicolumn{2}{|l|}{Férfiak} &
-    \multicolumn{2}{l|}{Nők} \\
-    \hline
-    $-$58 kg & Nem haladja meg a 58 kg-ot &
-    $-$49 kg & Nem haladja meg a 49 kg-ot \\
-    \hline
-    $-$68 kg & 58 kg felett és nem haladja meg a 68 kg-ot &
-    $-$57 kg & 49 kg felett és nem haladja meg a 57 kg-ot \\
-    \hline
-    $-$80 kg & 68 kg felett és nem haladja meg a 80 kg-ot &
-    $-$67 kg & 57 kg felett és nem haladja meg a 67 kg-ot \\
-    \hline
-    +80 kg & 50 kg felett & +67 kg & 67 kg felett \\
-    \hline
-  \end{tabularx}%
-}
+\weighttable
+  {58, 68, 80}
+  {49, 57, 67}
 
 \item
 \ruletext{5.3}
 
-\fullwidthtable{%
-  \begin{tabularx}{\textwidth}{|l|X|l|X|}
-    \hline
-    \multicolumn{2}{|l|}{Férfiak} &
-    \multicolumn{2}{l|}{Nők} \\
-    \hline
-    $-$45 kg & Nem haladja meg a 45 kg-ot &
-    $-$42 kg & Nem haladja meg a 42 kg-ot \\
-    \hline
-    $-$48 kg & 45 kg felett és nem haladja meg a 44 kg-ot &
-    $-$49 kg & 42 kg felett és nem haladja meg a 44 kg-ot \\
-    \hline
-    $-$51 kg & 48 kg felett és nem haladja meg a 46 kg-ot &
-    $-$53 kg & 44 kg felett és nem haladja meg a 46 kg-ot \\
-    \hline
-    $-$55 kg & 51 kg felett és nem haladja meg a 49 kg-ot &
-    $-$49 kg & 46 kg felett és nem haladja meg a 49 kg-ot \\
-    \hline
-    $-$59 kg & 55 kg felett és nem haladja meg a 52 kg-ot &
-    $-$53 kg & 49 kg felett és nem haladja meg a 52 kg-ot \\
-    \hline
-    $-$63 kg & 59 kg felett és nem haladja meg a 55 kg-ot &
-    $-$57 kg & 52 kg felett és nem haladja meg a 55 kg-ot \\
-    \hline
-    $-$68 kg & 63 kg felett és nem haladja meg a 59 kg-ot &
-    $-$62 kg & 55 kg felett és nem haladja meg a 59 kg-ot \\
-    \hline
-    $-$73 kg & 68 kg felett és nem haladja meg a 63 kg-ot &
-    $-$67 kg & 69 kg felett és nem haladja meg a 63 kg-ot \\
-    \hline
-    $-$78 kg & 73 kg felett és nem haladja meg a 68 kg-ot &
-    $-$73 kg & 63 kg felett és nem haladja meg a 68 kg-ot \\
-    \hline
-    +78 kg & 78 kg felett &
-    +68 kg & 68 kg felett \\
-    \hline
-  \end{tabularx}%
-}
+\weighttable
+  {45, 48, 51, 55, 59, 63, 68, 73, 78}
+  {42, 44, 46, 49, 52, 55, 59, 63, 68}
 
 \item
 \ruletext{5.4}
-\fullwidthtable{%
-  \begin{tabularx}{\textwidth}{|l|X|l|X|}
-  \hline
-  \multicolumn{2}{|l|}{Férfiak} &
-  \multicolumn{2}{l|}{Nők} \\
-  \hline
-  $-$48 kg & Nem haladja meg a 48 kg-ot &
-  $-$44 kg & Nem haladja meg a 44 kg-ot \\
-  \hline
-  $-$55 kg & 48 kg felett és nem haladja meg a 55 kg-ot &
-  $-$49 kg & 44 kg felett és nem haladja meg a 49 kg-ot \\
-  \hline
-  $-$63 kg & 55 kg felett és nem haladja meg a 63 kg-ot &
-  $-$55 kg & 49 kg felett és nem haladja meg a 55 kg-ot \\
-  \hline
-  $-$73 kg & 65 kg felett és nem haladja meg a 73 kg-ot &
-  $-$63 kg & 55 kg felett és nem haladja meg a 63 kg-ot \\
-  \hline
-  +73 kg & 73 kg felett &
-  +63 kg & 63 kg felett \\
-  \hline
-\end{tabularx}%
-}
+\weighttable
+  {48, 55, 63, 73}
+  {44, 49, 55, 63}
 
 \newpage
 \item
 \ruletext{5.5}
-\fullwidthtable{%
-  \begin{tabularx}{\textwidth}{|l|X|l|X|}
-  \hline
-  \multicolumn{2}{|l|}{Férfiak} &
-  \multicolumn{2}{l|}{Nők} \\
-  \hline
-  $-$33 kg & Nem haladja meg a 33 kg-ot &
-  $-$29 kg & Nem haladja meg a 29 kg-ot \\
-  \hline
-  $-$37 kg & 33 kg felett és nem haladja meg a 37 kg-ot &
-  $-$33 kg & 29 kg felett és nem haladja meg a 33 kg-ot \\
-  \hline
-  $-$41 kg & 37 kg felett és nem haladja meg a 41 kg-ot &
-  $-$37 kg & 33 kg felett és nem haladja meg a 37 kg-ot \\
-  \hline
-  $-$45 kg & 41 kg felett és nem haladja meg a 45 kg-ot &
-  $-$41 kg & 37 kg felett és nem haladja meg a 41 kg-ot \\
-  \hline
-  $-$49 kg & 45 kg felett és nem haladja meg a 49 kg-ot &
-  $-$44 kg & 41 kg felett és nem haladja meg a 44 kg-ot \\
-  \hline
-  $-$53 kg & 49 kg felett és nem haladja meg a 53 kg-ot &
-  $-$47 kg & 44 kg felett és nem haladja meg a 47 kg-ot \\
-  \hline
-  $-$57 kg & 53 kg felett és nem haladja meg a 57 kg-ot &
-  $-$51 kg & 47 kg felett és nem haladja meg a 51 kg-ot \\
-  \hline
-  $-$61 kg & 57 kg felett és nem haladja meg a 61 kg-ot &
-  $-$55 kg & 51 kg felett és nem haladja meg a 55 kg-ot \\
-  \hline
-  $-$65 kg & 61 kg felett és nem haladja meg a 65 kg-ot &
-  $-$59 kg & 55 kg felett és nem haladja meg a 59 kg-ot \\
-  \hline
-  +65 kg & 65 kg felett &
-  +59 kg & 59 kg felett \\
-  \hline
-\end{tabularx}%
-}
+\weighttable
+  {33, 37, 41, 45, 49, 53, 57, 61, 65}
+  {29, 33, 37, 41, 44, 47, 51, 55, 59}
 
   \begin{enumerate}
   \begin{samepage}
