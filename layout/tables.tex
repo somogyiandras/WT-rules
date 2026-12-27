@@ -1,0 +1,31 @@
+\usepackage{tabularx}
+\usepackage{collcell}
+\usepackage{expl3}
+
+% Full-width table independent of list indentation
+
+\newcommand{\fullwidthtable}[1]{%
+  \par
+  \noindent\makebox[\linewidth][r]{#1}%
+  \par
+}
+
+% New column type for the long texts
+\newfontface\interlight{Inter-Light.otf}[
+    Path = fonts/Inter/
+]
+
+\newcolumntype{Y}{>{\interlight}X}
+
+% Handling weight categories
+\ExplSyntaxOn
+
+  \newcommand{\weightclass}[1]{%
+    \int_compare:nNnTF { #1  } < 0
+      { \textendash \int_abs:n {#1} \nobreakspace kg }
+      { #1 \nobreakspace kg }
+  }
+
+\ExplSyntaxOff
+
+\newcolumntype{W}{>{\collectcell\weightclass}l<{\endcollectcell}}

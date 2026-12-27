@@ -3,3 +3,10 @@
 *.dvi
 *.vim
 *.pdf
+*.fls
+*.tar
+english_points/
+hu_points/
+update/
+15-21/ 
+szabalyok*

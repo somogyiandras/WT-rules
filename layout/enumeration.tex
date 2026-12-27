@@ -1,0 +1,44 @@
+
+\usepackage{enumitem}
+
+
+
+% Hierarchical numbering
+\renewcommand{\labelenumi}{\arabic{enumi}}
+\renewcommand{\labelenumii}{\arabic{enumi}.\arabic{enumii}}
+\renewcommand{\labelenumiii}{\arabic{enumi}.\arabic{enumii}.\arabic{enumiii}}
+\renewcommand{\labelenumiv}{\arabic{enumi}.\arabic{enumii}.\arabic{enumiii}.\arabic{enumiv}}
+
+% List formatting
+\setlist[enumerate,1]{
+  leftmargin=3ex,
+  rightmargin=0pt,
+  topsep=0pt,%
+  labelsep=1ex,
+  listparindent=0pt,
+  itemsep=1ex,
+  ref=\arabic{enumi}
+}
+
+\setlist[enumerate,2]{
+  leftmargin=4ex,
+  rightmargin=0pt,
+  labelsep=1ex,
+  labelwidth=0em,
+  ref=\arabic{enumi}.\arabic{enumii}
+}
+
+\setlist[enumerate,3]{
+  leftmargin=6ex,
+  rightmargin=0pt,
+  labelsep=1ex,
+  labelwidth=0em,
+  ref=\arabic{enumi}.\arabic{enumii}.\arabic{enumiii}
+}
+
+% Enumeration in explanations
+\newlist{expllist}{enumerate}{3}
+
+\setlist[expllist,1]{label=\alph*)}
+\setlist[expllist,2]{label=\textbullet)}
+\setlist[expllist,3]{label=\arabic*}
