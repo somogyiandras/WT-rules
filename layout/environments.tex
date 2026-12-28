@@ -1,0 +1,21 @@
+\newif\ifwtrulesInExpl
+
+\newenvironment{expl}{%
+  \wtrulesInExpltrue
+  \par\noindent\rule{\linewidth}{0.2pt}\par
+  \footnotesize
+}{%
+  \par\noindent\rule{\linewidth}{0.2pt}\par
+}
+
+\newenvironment{hunexpl}{%
+  \ifwtrulesInExpl
+  \else
+    \PackageError{wtrules}
+      {hunexpl must be inside expl}
+      {Place the hunexpl environment inside an expl environment.}%
+  \fi
+  \footnotesize\itshape
+}{%
+  \par
+}

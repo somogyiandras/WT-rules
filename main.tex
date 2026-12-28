@@ -73,15 +73,6 @@
   {0.5ex}
   {#1}
 
-% environment for the explanations
-\newenvironment{expl}[0]%
-  {\rule{\textwidth}{.2pt}\footnotesize}%
-  {\rule{\textwidth}{.2pt}\normalsize}
-
-\newenvironment{hunexpl}[0]%
-  {\footnotesize\itshape}%
-  {\normalsize}
-
 
 \usepackage{bookmark}
 \IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
@@ -95,6 +86,7 @@
 % Import layout
 \input{layout/enumeration.tex}
 \input{layout/tables.tex}
+\input{layout/environments.tex}
 
 % címlap és tartalomjegyzék
 \title{WT Küzdő versenyszabályok és értelmezésük}
@@ -126,15 +118,14 @@
 \end{enumerate}
 
 \begin{expl}
-\section*{(Értelmezés)}
-\ruletext{1.i_1}
-\end{expl}
+  \section*{(Értelmezés)}
+  \ruletext{1.i_1}
 
-\begin{hunexpl}
-\section*{(Hazai alkalmazás)}
-\ruletext{1.i_2}
+  \begin{hunexpl}
+    \section*{(Hazai alkalmazás)}
+    \ruletext{1.i_2}
 \end{hunexpl}
-
+\end{expl}
 
 \chapter{Alkalmazás}
 
@@ -386,66 +377,16 @@
   \item
   \ruletext{5.5.1}
 
-    \begin{center}
-    \begin{tabular}{ |l|l|l|l| }
-     \hline
-     \multicolumn{4}{|l|}{Férfiak} \\
-     \hline
-     \multicolumn{2}{|l|}{Kadett versenyző magassága} & maximális súly & minimális súly\\
-     \hline
-     $-$148 cm & Nem haladja meg a 148 cm-t & 45 kg & 33 kg \\
-     \hline
-     $-$152 cm & 148 cm felett és nem haladja meg a 152 cm-t & 48 kg & 35 kg \\
-     \hline
-     $-$156 cm & 152 cm felett és nem haladja meg a 156 cm-t & 51 kg & 37 kg \\
-     \hline
-     $-$160 cm & 156 cm felett és nem haladja meg a 160 cm-t & 53 kg & 39 kg \\
-     \hline
-     $-$164 cm & 160 cm felett és nem haladja meg a 164 cm-t & 56 kg & 41 kg \\
-     \hline
-     $-$168 cm & 164 cm felett és nem haladja meg a 168 cm-t & 59 kg & 43 kg \\
-     \hline
-     $-$172 cm & 168 cm felett és nem haladja meg a 172 cm-t & 61 kg & 45 kg \\
-     \hline
-     $-$176 cm & 172 cm felett és nem haladja meg a 176 cm-t & 64 kg & 47 kg \\
-     \hline
-     $-$180 cm & 176 cm felett és nem haladja meg a 180 cm-t & 67 kg & 49 kg \\
-     \hline
-     +180 cm & Over 180 cm & 80 kg & 52 kg  \\
-     \hline
-    \end{tabular}
-    \end{center}
+    \heighttable
+      {148, 152, 156, 160, 164, 168, 172, 176, 180}
+      {45, 48, 51, 53, 56, 59, 61, 64, 67, 80}
+      {33, 35, 37, 39, 41, 43, 45, 47, 49, 52}
     \end{samepage}
 
-    \begin{center}
-    \begin{tabular}{ |l|l|l|l| }
-     \hline
-     \multicolumn{4}{|l|}{Nők} \\
-     \hline
-     \multicolumn{2}{|l|}{Kadett versenyző magassága} & maximális súly & minimális súly \\
-     \hline
-     $-$144 cm & Nem haladja meg a 144 cm-t & 43 kg & 32 kg \\
-     \hline
-     $-$148 cm & 144 cm felett és nem haladja meg a 148 cm-t & 45 kg & 33 kg \\
-     \hline
-     $-$152 cm & 148 cm felett és nem haladja meg a 152 cm-t & 48 kg & 35 kg \\
-     \hline
-     $-$156 cm & 152 cm felett és nem haladja meg a 156 cm-t & 51 kg & 37 kg \\
-     \hline
-     $-$160 cm & 156 cm felett és nem haladja meg a 160 cm-t & 53 kg & 39 kg \\
-     \hline
-     $-$164 cm & 160 cm felett és nem haladja meg a 164 cm-t & 56 kg & 41 kg \\
-     \hline
-     $-$168 cm & 164 cm felett és nem haladja meg a 168 cm-t & 59 kg & 43 kg \\
-     \hline
-     $-$172 cm & 168 cm felett és nem haladja meg a 172 cm-t & 61 kg & 45 kg \\
-     \hline
-     $-$176 cm & 172 cm felett és nem haladja meg a 176 cm-t & 64 kg & 47 kg \\
-     \hline
-     +176 cm & Over 176 cm & 75 kg & 50 kg \\
-     \hline
-    \end{tabular}
-    \end{center}
+    \heighttable[Nők]
+      {144, 148, 152, 156, 160, 164, 168, 172, 176}
+      {43, 45, 48, 51, 53, 56, 59, 61, 64, 75}
+      {32, 33, 35, 37, 39, 41, 43, 45, 47, 50}
   \end{enumerate}
 
 \newpage

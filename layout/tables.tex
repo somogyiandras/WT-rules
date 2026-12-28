@@ -2,7 +2,7 @@
 \usepackage{collcell}
 \usepackage{expl3}
 
-% Full-width table independent of list indentation
+% Teljes szélességű táblázat a felsorolás behúzásától függetlenül
 
 \newcommand{\fullwidthtable}[1]{%
   \par
@@ -10,32 +10,27 @@
   \par
 }
 
-% New column type for the long texts
-\newfontface\interlight{Inter-Light.otf}[
-    Path = fonts/Inter/
-]
-
-\newcolumntype{Y}{>{\interlight}X}
-
-% Handling weight categories
-\ExplSyntaxOn
-
-  \newcommand{\weightclass}[1]{%
-    \int_compare:nNnTF { #1  } < 0
-      { \textendash \int_abs:n {#1} \nobreakspace kg }
-      { #1 \nobreakspace kg }
-  }
-
-\ExplSyntaxOff
-
-\newcolumntype{W}{>{\collectcell\weightclass}l<{\endcollectcell}}
+% Az azonos szélességű számjegyek csak a táblázatokban érvényesek.
+\AddToHook{env/tabular/begin}{\addfontfeatures{Numbers=Monospaced}}
+\AddToHook{env/tabularx/begin}{\addfontfeatures{Numbers=Monospaced}}
 
 \ExplSyntaxOn
+
+% Az Interben a pluszjel szélesebb a nagykötőjelnél.
+\cs_new_protected:Npn \wt_sign:n #1
+  { \makebox[\widthof{+}][c]{#1} }
+
+\newcommand{\weightclass}[1]{
+  \int_compare:nNnTF {#1} < 0
+    { \wt_sign:n {\textendash} \int_abs:n {#1} }
+    { \wt_sign:n {+} \int_eval:n {#1} }
+  \nobreakspace kg
+}
+
+% A vezérlőszó egyetlen token, így az array saját W típusa megmarad.
+\newcolumntype{\wt_W}{>{\collectcell\weightclass}l<{\endcollectcell}}
+
 \tl_new:N \l_wt_weight_rows_tl
-
-% A kétjegyű súlyhatárok közül az ötvenesek elé kell „az”.
-\cs_new:Npn \wt_weight_article:n #1
-  { \int_compare:nTF { 50 <= #1 < 60 } {az} {a} }
 
 % Egy oszloppár. Az első sorban az alsó, az utolsóban a felső határ üres.
 \cs_new_protected:Npn \wt_weight_pair:nn #1#2
@@ -45,10 +40,10 @@
       {
         \tl_put_right:Nn \l_wt_weight_rows_tl { -#2 & }
         \tl_if_empty:nTF {#1}
-          { \tl_put_right:Nn \l_wt_weight_rows_tl { Nem~ } }
-          { \tl_put_right:Nn \l_wt_weight_rows_tl { #1\nobreakspace kg~felett~és~nem~ } }
+          { \tl_put_right:Nn \l_wt_weight_rows_tl { Legfeljebb~ } }
+          { \tl_put_right:Nn \l_wt_weight_rows_tl { #1\nobreakspace kg~felett,~legfeljebb~ } }
         \tl_put_right:Nn \l_wt_weight_rows_tl
-          { haladja~meg~\wt_weight_article:n {#2}~#2\nobreakspace kg-ot }
+          { #2\nobreakspace kg }
       }
   }
 
@@ -60,6 +55,9 @@
       { \clist_item:nn {#1} {#2} }
   }
 
+% =====================================================================
+% BELÉPÉSI PONT: \weighttable — Súlycsoportok
+% =====================================================================
 % Két egyforma hosszú, növekvő lista, egész kg-ban.
 \NewDocumentCommand{\weighttable}{mm}
   {
@@ -76,7 +74,7 @@
             \tl_put_right:Nn \l_wt_weight_rows_tl { \\ \hline }
           }
         \fullwidthtable{
-          \begin{tabularx}{\textwidth}{|W|Y|W|Y|}
+          \begin{tabularx}{\textwidth}{|\wt_W|X|\wt_W|X|}
             \hline
             \multicolumn{2}{|l|}{Férfiak} & \multicolumn{2}{l|}{Nők} \\
             \hline
@@ -84,7 +82,68 @@
           \end{tabularx}
         }
       }
-      { \PackageError{wt-rules}{Hibas~sulycsoportlistak}{Ket~azonos~hosszu,~nem~ures~lista~kell.} }
+      { \PackageError{wt-rules}{Invalid~weight~class~lists}{Provide~two~nonempty~lists~of~equal~length.} }
+    \group_end:
+  }
+\ExplSyntaxOff
+
+\ExplSyntaxOn
+\tl_new:N \l_wt_height_rows_tl
+
+% Az első sorban nincs alsó, az utolsóban nincs felső magassághatár.
+\cs_new_protected:Npn \wt_height_pair:nn #1#2
+  {
+    \tl_if_empty:nTF {#2}
+      { \tl_put_right:Nn \l_wt_height_rows_tl
+          { \wt_sign:n {+} #1\nobreakspace cm & #1\nobreakspace cm~felett } }
+      {
+        \tl_put_right:Nn \l_wt_height_rows_tl { \wt_sign:n {\textendash} #2\nobreakspace cm & }
+        \tl_if_empty:nTF {#1}
+          { \tl_put_right:Nn \l_wt_height_rows_tl { Legfeljebb~ } }
+          { \tl_put_right:Nn \l_wt_height_rows_tl { #1\nobreakspace cm~felett,~legfeljebb~ } }
+        \tl_put_right:Nn \l_wt_height_rows_tl { #2\nobreakspace cm }
+      }
+  }
+
+% Az első három argumentum a három lista, a negyedik a sor száma.
+\cs_new_protected:Npn \wt_height_row:nnnn #1#2#3#4
+  {
+    \exp_args:Nee \wt_height_pair:nn
+      { \clist_item:nn {#1} {#4-1} }
+      { \clist_item:nn {#1} {#4} }
+    \tl_put_right:Ne \l_wt_height_rows_tl
+      {
+        & \clist_item:nn {#2} {#4} \exp_not:n { \nobreakspace kg }
+        & \clist_item:nn {#3} {#4} \exp_not:n { \nobreakspace kg \\ \hline }
+      }
+  }
+
+% =====================================================================
+% BELÉPÉSI PONT: \heighttable — Kadett magasságkategóriák
+% =====================================================================
+% \heighttable[Nők]{magassághatárok (cm)}{maximális súlyok (kg)}{minimális súlyok (kg)}
+% A nyitott felső kategóriához is tartozik egy-egy súlyérték.
+\NewDocumentCommand{\heighttable}{O{Férfiak}mmm}
+  {
+    \group_begin:
+    \int_compare:nTF
+      { 1 < \clist_count:n {#2} + 1 = \clist_count:n {#3} = \clist_count:n {#4} }
+      {
+        \tl_clear:N \l_wt_height_rows_tl
+        \int_step_inline:nn { \clist_count:n {#3} }
+          { \wt_height_row:nnnn {#2} {#3} {#4} {##1} }
+        \fullwidthtable{
+          \begin{tabularx}{\textwidth}{|l|X|l|l|}
+            \hline
+            \multicolumn{4}{|l|}{#1} \\ \hline
+            \multicolumn{2}{|l|}{Kadett~versenyző~magassága}
+              & maximális~súly & minimális~súly \\ \hline
+            \tl_use:N \l_wt_height_rows_tl
+          \end{tabularx}
+        }
+      }
+      { \PackageError{wt-rules}{Invalid~height~or~weight~list}
+          {Provide~at~least~one~height~limit.~Each~weight~list~must~have~one~more~entry~than~the~height~list.} }
     \group_end:
   }
 \ExplSyntaxOff
