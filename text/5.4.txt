@@ -1,1 +1,4 @@
 Az ifjúsági olimpia férfi és női súlycsoportjai a következők:
+\weighttable
+  {48, 55, 63, 73}
+  {44, 49, 55, 63}

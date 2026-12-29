@@ -1,1 +1,12 @@
 Kadett korosztályos versenyeken a következő magassági kategóriák lettek meghatározva:
+
+\heighttable
+  {148, 152, 156, 160, 164, 168, 172, 176, 180}
+  {45, 48, 51, 53, 56, 59, 61, 64, 67, 80}
+  {33, 35, 37, 39, 41, 43, 45, 47, 49, 52}
+\end{samepage}
+
+\heighttable[Nők]
+  {144, 148, 152, 156, 160, 164, 168, 172, 176}
+  {43, 45, 48, 51, 53, 56, 59, 61, 64, 75}
+  {32, 33, 35, 37, 39, 41, 43, 45, 47, 50}

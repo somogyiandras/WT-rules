@@ -1,1 +1,21 @@
 A csapatversenyek súlycsoportjai a következők:
+\fullwidthtable{%
+  \begin{tabularx}{\textwidth}{|l|>{\centering\arraybackslash}X|l|l|}
+    \hline
+    Kategória & Versenyzők
+      & \multicolumn{2}{c|}{Maximális összsúly} \\
+    \cline{3-4}
+    & maximális száma & Felnőtt & Junior \\ \hline
+    Férfi páros & 2 & 160~kg vagy 130~kg & 150~kg \\ \hline
+    Női páros   & 2 & 135~kg vagy 110~kg & 125~kg \\ \hline
+    Férfi csapat & 4 & 300~kg & 280~kg \\ \cline{2-4}
+                 & 3 & 240~kg & 225~kg \\ \hline
+    Női csapat   & 4 & 260~kg & 240~kg \\ \cline{2-4}
+                 & 3 & 200~kg & 185~kg \\ \hline
+    Vegyes csapat & 4 (legfeljebb 2~férfi
+      & 2~nő: 135~kg & 2~nő: 125~kg \\
+    & és 2~nő) & 2~férfi: 160~kg & 2~férfi: 150~kg \\ \hline
+  \end{tabularx}%
+}
+* A csereversenyzőknek is részt kell venniük a mérlegelésen.\par
+** Csere után a négy versenyző újraszámított összsúlyát kell figyelembe venni. A beállók súlya beleszámít, a lecserélt versenyzőké nem.

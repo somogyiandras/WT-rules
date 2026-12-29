@@ -1,1 +1,5 @@
 Az olimpiai játékok felnőtt férfi és női súlycsoportjai a következők:
+
+\weighttable
+  {58, 68, 80}
+  {49, 57, 67}

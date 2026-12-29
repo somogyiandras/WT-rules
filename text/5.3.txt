@@ -1,1 +1,5 @@
 A nem olimpiai játékok junior férfi és női súlycsoportjai a következők:
+
+\weighttable
+  {45, 48, 51, 55, 59, 63, 68, 73, 78}
+  {42, 44, 46, 49, 52, 55, 59, 63, 68}

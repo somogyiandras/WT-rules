@@ -1,1 +1,4 @@
 A kadett férfi és női súlycsoportok a következők:
+\weighttable
+  {33, 37, 41, 45, 49, 53, 57, 61, 65}
+  {29, 33, 37, 41, 44, 47, 51, 55, 59}

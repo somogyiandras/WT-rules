@@ -1,0 +1,5 @@
+6 férfi és női súlycsoport
+
+\weighttable
+  {54, 60, 67, 74, 82}
+  {46, 51, 57, 63, 70}
