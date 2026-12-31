@@ -1,0 +1,53 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210mm" height="297.0mm" viewBox="-10.5 -13.6 21 29.7">
+  <!-- 1 egység = 1 m, 1:100. A pályák origója a középpont. -->
+  <g id="octogon_floor_1">
+    <text x="0" y="-12.52" text-anchor="middle" font-family="sans-serif" font-size="0.58" font-weight="700" fill="black">Oktogon a talajon – egy pontozóbíró</text>
+    <use xlink:href="components/octagon_area.svg#octagon_area" x="0" y="0"/>
+    <use xlink:href="components/medical_table.svg#medical_table" x="4.4" y="-11.1"/>
+    <use xlink:href="components/officials.svg#officials" x="-8" y="12.42"/>
+    <use xlink:href="components/judge_table_4.svg#judge_table_4" x="-2" y="9.27"/>
+    <text x="-2.37" y="11.51" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">PSS-operátor</text>
+    <text x="-0.48" y="11.51" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">PB 1</text>
+    <text x="0.62" y="11.51" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">Asz</text>
+    <text x="2.24" y="11.51" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">Videózsűri</text>
+    <path d="M-4.3 -7.84h8.6v0.52h-8.6Z" fill="white" stroke="black" stroke-width="0.035" stroke-linejoin="round"/>
+    <use xlink:href="components/coach.svg#coach" x="-4.23" y="-8.7"/>
+    <text x="-4.35" y="-9.41" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">Kék</text>
+    <text x="-4.35" y="-8.96" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">edző</text>
+    <text x="-2.18" y="-9.41" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">Kék</text>
+    <text x="-2.18" y="-8.96" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">csapatorvos</text>
+    <use xlink:href="components/coach.svg#coach" x="2.03" y="-8.7"/>
+    <text x="4.35" y="-9.41" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">Piros</text>
+    <text x="4.35" y="-8.96" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">edző</text>
+    <text x="2.18" y="-9.41" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">Piros</text>
+    <text x="2.18" y="-8.96" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">csapatorvos</text>
+    <use xlink:href="components/components.svg#monitor" x="-0.5" y="7.77"/>
+    <text x="0" y="9.09" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">M1</text>
+    <use xlink:href="components/components.svg#monitor" x="-5.64" y="-7.97"/>
+    <text x="-5.14" y="-8.21" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">M2</text>
+    <use xlink:href="components/components.svg#monitor" x="4.64" y="-7.97"/>
+    <text x="5.14" y="-8.21" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">M3</text>
+    <g transform="translate(-6 8.94) rotate(180)">
+      <use xlink:href="components/components.svg#screen" x="-1.1" y="0"/>
+    </g>
+    <g transform="translate(-6 8.55) rotate(-45)">
+      <use xlink:href="components/components.svg#camera" x="-0.245" y="-0.2"/>
+    </g>
+    <text x="-6" y="9.54" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">C1</text>
+    <g transform="translate(6.96 -8.71) rotate(0)">
+      <use xlink:href="components/components.svg#screen" x="-1.1" y="0"/>
+    </g>
+    <g transform="translate(6.96 -8.32) rotate(135)">
+      <use xlink:href="components/components.svg#camera" x="-0.245" y="-0.2"/>
+    </g>
+    <text x="6.96" y="-8.94" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">C2</text>
+    <g transform="translate(6 8.94) rotate(180)">
+      <use xlink:href="components/components.svg#screen" x="-1.1" y="0"/>
+    </g>
+    <g transform="translate(6 8.55) rotate(-135)">
+      <use xlink:href="components/components.svg#camera" x="-0.245" y="-0.2"/>
+    </g>
+    <text x="6" y="9.54" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">C3</text>
+  </g>
+</svg>

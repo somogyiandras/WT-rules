@@ -1,25 +1,29 @@
+OUTPUT ?= szabalyok
+
 LAYOUTDIR := layout
 FIGDIR := figures
+COMPONENTDIR := $(FIGDIR)/components
 TEXTDIR := text
 
 layoutfiles := $(wildcard $(LAYOUTDIR)/*.tex)
 
 svgfiles := $(wildcard $(FIGDIR)/*.svg)
+components := $(wildcard $(COMPONENTDIR)/*.svg)
 pdfpages := $(svgfiles:.svg=.pdf)
 textfiles := $(wildcard $(TEXTDIR)/*.txt)
 
-szabalyok.pdf: main.tex $(layoutfiles) $(pdfpages) $(textfiles)
-	texfot latexmk -lualatex -file-line-error -halt-on-error -jobname=szabalyok main.tex
+$(OUTPUT).pdf: main.tex $(layoutfiles) $(pdfpages) $(textfiles)
+	texfot latexmk -lualatex -file-line-error -halt-on-error -jobname=$(OUTPUT) main.tex
 
-# Csak az oktogonábrákra vonatkozik. Példa másik fontkönyvtárra:
+# A versenyterület ábráira vonatkozik. Példa másik fontkönyvtárra:
 # make FONTFAMILY="Source Sans 3" FONTDIR=fonts/SourceSans3
 FONTFAMILY ?= Inter
 FONTDIR ?= fonts/$(FONTFAMILY)
 # A shell a szóközt tartalmazó neveket is egyben kapja meg.
 export FONTFAMILY FONTDIR
 
-octagons := $(filter $(FIGDIR)/octogon_%.pdf,$(pdfpages))
-fontconfig := szabalyok-figures.conf
+courts := $(filter $(FIGDIR)/octogon_%.pdf $(FIGDIR)/square_%.pdf,$(pdfpages))
+fontconfig := $(OUTPUT)-figures.conf
 
 # A sans-serif helyére az export idejére a kiválasztott család kerül.
 define figure_config_xml
@@ -53,7 +57,9 @@ $(fontconfig): FORCE
 		mv "$$tmp" "$@"; \
 	fi
 
-$(octagons): $(FIGDIR)/%.pdf: $(FIGDIR)/%.svg $(fontconfig) Makefile
+$(courts): $(components)
+
+$(courts): $(FIGDIR)/%.pdf: $(FIGDIR)/%.svg $(fontconfig) Makefile
 	FONTCONFIG_FILE="$(CURDIR)/$(fontconfig)" inkscape --export-type=pdf --export-filename=$@ $<
 
 $(FIGDIR)/%.pdf: $(FIGDIR)/%.svg
@@ -69,4 +75,4 @@ overfull underfull: context := -B1 -A3
 
 # A grep 1-es kódja üres találati listát jelent, a többi hibát továbbadjuk.
 warnings errors overfull underfull:
-	@grep --color=auto -nE $(context) '$(pattern)' szabalyok.log || test $$? -eq 1
+	@grep --color=auto -nE $(context) '$(pattern)' $(OUTPUT).log || test $$? -eq 1

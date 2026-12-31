@@ -1,0 +1,9 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="24.0mm" height="10mm" viewBox="-0.1 -0.1 2.4 1">
+  <!-- 1 egység = 1 m, 1:100. A pályák origója a középpont. -->
+  <g id="coach">
+    <use xlink:href="components.svg#screen" x="0" y="0"/>
+    <use xlink:href="components.svg#chair" x="0.4" y="0.15"/>
+    <use xlink:href="components.svg#chair" x="1.38" y="0.15"/>
+  </g>
+</svg>

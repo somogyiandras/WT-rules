@@ -1,0 +1,83 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210mm" height="297.0mm" viewBox="-10.5 -13.6 21 29.7">
+  <!-- A szőnyeg helyi koordinátái méterben értendők. -->
+  <g id="octogon_mat_roll">
+    <text x="0" y="-12.52" text-anchor="middle" font-family="sans-serif" font-size="0.58" font-weight="700" fill="black">Oktogon tekercses szőnyegen</text>
+    <g transform="translate(0 1) scale(1.4)">
+      <path d="M-6 -6h12v12h-12Z" fill="#090642" stroke="black" stroke-width="0" stroke-linejoin="round"/>
+      <path d="M4.000000,1.656854 1.656854,4.000000 -1.656854,4.000000 -4.000000,1.656854 -4.000000,-1.656854 -1.656854,-4.000000 1.656854,-4.000000 4.000000,-1.656854Z" fill="#f68b21" stroke="black" stroke-width="0.025" stroke-linejoin="round"/>
+      <path d="M3.400000,1.408326 1.408326,3.400000 -1.408326,3.400000 -3.400000,1.408326 -3.400000,-1.408326 -1.408326,-3.400000 1.408326,-3.400000 3.400000,-1.408326Z" fill="#090642" stroke="black" stroke-width="0.025" stroke-linejoin="round"/>
+      <g transform="translate(0 0) rotate(0)">
+        <g transform="translate(4 0) rotate(0)">
+          <path d="M0 0H2M0 -.09v.18M2 -.09v.18" fill="none" stroke="white" stroke-width="0.014" stroke-linejoin="round"/>
+          <path d="M0 0l.12 -.04v.08Z M2 0l-.12 -.04v.08Z" fill="white" stroke="white" stroke-width="0" stroke-linejoin="round"/>
+          <text x="1.0" y="-0.1" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="white">2 m</text>
+        </g>
+      </g>
+      <g transform="translate(0 0) rotate(90)">
+        <g transform="translate(4 0) rotate(0)">
+          <path d="M0 0H2M0 -.09v.18M2 -.09v.18" fill="none" stroke="white" stroke-width="0.014" stroke-linejoin="round"/>
+          <path d="M0 0l.12 -.04v.08Z M2 0l-.12 -.04v.08Z" fill="white" stroke="white" stroke-width="0" stroke-linejoin="round"/>
+          <text transform="rotate(180 1 0)" x="1.0" y="-0.1" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="white">2 m</text>
+        </g>
+      </g>
+      <g transform="translate(0 0) rotate(180)">
+        <g transform="translate(4 0) rotate(0)">
+          <path d="M0 0H2M0 -.09v.18M2 -.09v.18" fill="none" stroke="white" stroke-width="0.014" stroke-linejoin="round"/>
+          <path d="M0 0l.12 -.04v.08Z M2 0l-.12 -.04v.08Z" fill="white" stroke="white" stroke-width="0" stroke-linejoin="round"/>
+          <text transform="rotate(180 1 0)" x="1.0" y="-0.1" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="white">2 m</text>
+        </g>
+      </g>
+      <g transform="translate(0 0) rotate(270)">
+        <g transform="translate(4 0) rotate(0)">
+          <path d="M0 0H2M0 -.09v.18M2 -.09v.18" fill="none" stroke="white" stroke-width="0.014" stroke-linejoin="round"/>
+          <path d="M0 0l.12 -.04v.08Z M2 0l-.12 -.04v.08Z" fill="white" stroke="white" stroke-width="0" stroke-linejoin="round"/>
+          <text x="1.0" y="-0.1" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="white">2 m</text>
+        </g>
+      </g>
+      <g transform="translate(0 0) rotate(-45)">
+        <g transform="translate(4.09 -1.657) rotate(90)">
+          <path d="M0 0H3.314M0 -.09v.18M3.314 -.09v.18" fill="none" stroke="#ffdf61" stroke-width="0.014" stroke-linejoin="round"/>
+          <path d="M0 0l.12 -.04v.08Z M3.314 0l-.12 -.04v.08Z" fill="#ffdf61" stroke="#ffdf61" stroke-width="0" stroke-linejoin="round"/>
+          <text x="1.657" y="-0.16" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="#ffdf61">3,3 m</text>
+        </g>
+      </g>
+      <g transform="translate(0 0) rotate(0)">
+        <g transform="translate(4.09 -1.657) rotate(90)">
+          <path d="M0 0H3.314M0 -.09v.18M3.314 -.09v.18" fill="none" stroke="#ffdf61" stroke-width="0.014" stroke-linejoin="round"/>
+          <path d="M0 0l.12 -.04v.08Z M3.314 0l-.12 -.04v.08Z" fill="#ffdf61" stroke="#ffdf61" stroke-width="0" stroke-linejoin="round"/>
+          <text x="0.83" y="-0.16" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="#ffdf61">3,3 m</text>
+        </g>
+      </g>
+      <g transform="translate(0 0) rotate(45)">
+        <g transform="translate(4.09 -1.657) rotate(90)">
+          <path d="M0 0H3.314M0 -.09v.18M3.314 -.09v.18" fill="none" stroke="#ffdf61" stroke-width="0.014" stroke-linejoin="round"/>
+          <path d="M0 0l.12 -.04v.08Z M3.314 0l-.12 -.04v.08Z" fill="#ffdf61" stroke="#ffdf61" stroke-width="0" stroke-linejoin="round"/>
+          <text transform="rotate(180 1.657 -0.26)" x="1.657" y="-0.16" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="#ffdf61">3,3 m</text>
+        </g>
+      </g>
+      <g transform="translate(-6 -7.08) rotate(0)">
+        <path d="M0 0H12M0 -.09v.18M12 -.09v.18" fill="none" stroke="black" stroke-width="0.014" stroke-linejoin="round"/>
+        <path d="M0 0l.12 -.04v.08Z M12 0l-.12 -.04v.08Z" fill="black" stroke="black" stroke-width="0" stroke-linejoin="round"/>
+        <text x="6.0" y="-0.1" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="black">12 m</text>
+      </g>
+      <g transform="translate(0 0) rotate(0)">
+        <g transform="translate(-4 0) rotate(0)">
+          <path d="M0 0H8M0 -.09v.18M8 -.09v.18" fill="none" stroke="white" stroke-width="0.014" stroke-linejoin="round"/>
+          <path d="M0 0l.12 -.04v.08Z M8 0l-.12 -.04v.08Z" fill="white" stroke="white" stroke-width="0" stroke-linejoin="round"/>
+        </g>
+      </g>
+      <g transform="translate(0 0) rotate(90)">
+        <g transform="translate(-4 0) rotate(0)">
+          <path d="M0 0H8M0 -.09v.18M8 -.09v.18" fill="none" stroke="white" stroke-width="0.014" stroke-linejoin="round"/>
+          <path d="M0 0l.12 -.04v.08Z M8 0l-.12 -.04v.08Z" fill="white" stroke="white" stroke-width="0" stroke-linejoin="round"/>
+        </g>
+      </g>
+      <text x="1.89" y="-0.15" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="white">8 m</text>
+      <text x="0.57" y="2.1" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="white">8 m</text>
+    </g>
+    <text x="0" y="11.38" text-anchor="middle" font-family="sans-serif" font-size="0.46" font-weight="700" fill="black">Küzdőterület</text>
+    <text x="0" y="12.12" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">A szemközti oldalak távolsága 8 m.</text>
+    <text x="0" y="12.9" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">Az oktogon oldalhossza megközelítőleg 3,3 m.</text>
+  </g>
+</svg>
