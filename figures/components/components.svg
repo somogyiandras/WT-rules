@@ -1,0 +1,88 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="460mm" height="290mm" viewBox="0 0 46 29">
+  <!-- 1 egység = 1 m, 1:100. A pályák origója a középpont. -->
+  <g id="components">
+    <g transform="translate(1 1) rotate(0)">
+      <g id="table">
+        <path d="M0 0h2v0.5h-2Z" fill="white" stroke="black" stroke-width="0.035" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="translate(4 1) rotate(0)">
+      <g id="chair">
+        <path d="M0 .1Q0 0 .1 0H.32Q.42 0 .42 .1V.42H0Z" fill="#484848" stroke="black" stroke-width="0.024" stroke-linejoin="round"/>
+        <path d="M0 .11H.42" fill="none" stroke="black" stroke-width="0.035" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="translate(6 1) rotate(0)">
+      <g id="screen">
+        <path d="M0 0V.77H2.2V0" fill="none" stroke="black" stroke-width="0.075" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="translate(10 1) rotate(0)">
+      <g id="screen_double">
+        <path d="M0 0V.77H4.2V0" fill="none" stroke="black" stroke-width="0.075" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="translate(16 1) rotate(0)">
+      <g id="camera">
+        <path d="M0 .02H.32V.12L.49 .03V.37L.32 .28V.38H0Z" fill="black" stroke="black" stroke-width="0.015" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="translate(18 1) rotate(0)">
+      <g id="monitor">
+        <path d="M0 0h1v0.61h-1Z" fill="black" stroke="black" stroke-width="0.035" stroke-linejoin="round"/>
+        <path d="M0.045 0.045h0.455v0.51h-0.455Z" fill="#003b96" stroke="black" stroke-width="0" stroke-linejoin="round"/>
+        <path d="M0.5 0.045h0.455v0.51h-0.455Z" fill="#c40016" stroke="black" stroke-width="0" stroke-linejoin="round"/>
+        <path d="M.5 .61V.75M.24 .76H.76" fill="none" stroke="black" stroke-width="0.075" stroke-linejoin="round"/>
+        <text x="0.27" y="0.44" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="white">0</text>
+        <text x="0.73" y="0.44" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="white">0</text>
+      </g>
+    </g>
+    <g transform="translate(5 7) rotate(0)">
+      <g id="octagon">
+        <path d="M4.000000,1.656854 1.656854,4.000000 -1.656854,4.000000 -4.000000,1.656854 -4.000000,-1.656854 -1.656854,-4.000000 1.656854,-4.000000 4.000000,-1.656854Z" fill="#dedede" stroke="black" stroke-width="0.025" stroke-linejoin="round"/>
+        <path d="M3.400000,1.408326 1.408326,3.400000 -1.408326,3.400000 -3.400000,1.408326 -3.400000,-1.408326 -1.408326,-3.400000 1.408326,-3.400000 3.400000,-1.408326Z" fill="white" stroke="black" stroke-width="0.025" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="translate(15 7) rotate(0)">
+      <g id="square">
+        <path d="M4.000000,4.000000 -4.000000,4.000000 -4.000000,-4.000000 4.000000,-4.000000Z" fill="#dedede" stroke="black" stroke-width="0.025" stroke-linejoin="round"/>
+        <path d="M3.400000,3.400000 -3.400000,3.400000 -3.400000,-3.400000 3.400000,-3.400000Z" fill="white" stroke="black" stroke-width="0.025" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="translate(7 19) rotate(0)">
+      <g id="area">
+        <path d="M-6 -6h12v12h-12Z" fill="white" stroke="black" stroke-width="0.035" stroke-linejoin="round"/>
+      </g>
+    </g>
+    <g transform="translate(22 20) rotate(0)">
+      <g id="platform">
+        <path d="M-7.73 -7.73h15.46v15.46h-15.46Z" fill="white" stroke="black" stroke-width="0.035" stroke-linejoin="round"/>
+        <g transform="translate(0 0) rotate(0)">
+          <path d="M-1 6h2v1.7300000000000004h-2Z" fill="white" stroke="black" stroke-width="0.035" stroke-linejoin="round"/>
+          <path d="M-1 6.4325h2" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+          <path d="M-1 6.865h2" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+          <path d="M-1 7.2975h2" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(0 0) rotate(90)">
+          <path d="M-0.5 6h1.0v1.7300000000000004h-1.0Z" fill="white" stroke="black" stroke-width="0.035" stroke-linejoin="round"/>
+          <path d="M-0.5 6.4325h1.0" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+          <path d="M-0.5 6.865h1.0" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+          <path d="M-0.5 7.2975h1.0" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(0 0) rotate(180)">
+          <path d="M-1 6h2v1.7300000000000004h-2Z" fill="white" stroke="black" stroke-width="0.035" stroke-linejoin="round"/>
+          <path d="M-1 6.4325h2" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+          <path d="M-1 6.865h2" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+          <path d="M-1 7.2975h2" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+        </g>
+        <g transform="translate(0 0) rotate(270)">
+          <path d="M-0.5 6h1.0v1.7300000000000004h-1.0Z" fill="white" stroke="black" stroke-width="0.035" stroke-linejoin="round"/>
+          <path d="M-0.5 6.4325h1.0" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+          <path d="M-0.5 6.865h1.0" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+          <path d="M-0.5 7.2975h1.0" fill="none" stroke="black" stroke-width="0.04" stroke-linejoin="round"/>
+        </g>
+      </g>
+    </g>
+  </g>
+</svg>

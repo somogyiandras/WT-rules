@@ -1,0 +1,11 @@
+O-1–O-4 – A versenyterület külső vonalai.\\
+B-1–B-8 – Az oktogon határvonalai (négyzet esetén B-1–B-4).\\
+VB – Vezetőbíró.\\
+PB 1, PB 2, PB 3 – Pontozóbírók.\\
+C1, C2, C3 – Kamerák.\\
+M1, M2, M3, M4 – Eredményjelző monitorok.\\
+PSS-operátor – Az elektronikus pontozórendszer kezelője.\\
+Asz – Technikai asszisztens.\\
+OVR – Helyszíni eredménykezelés.\\
+TD – Technikai Delegált.\\
+CSB – Versenyfelügyelő Bizottság.

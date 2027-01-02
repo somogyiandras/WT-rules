@@ -1,0 +1,59 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="210mm" height="297.0mm" viewBox="-10.5 -13.6 21 29.7">
+  <!-- A szőnyeg helyi koordinátái méterben értendők. -->
+  <g id="octogon_mat_080">
+    <text x="0" y="-12.52" text-anchor="middle" font-family="sans-serif" font-size="0.58" font-weight="700" fill="black">Oktogon 0,8 m-es puzzle-elemekből</text>
+    <g transform="translate(0 1) scale(1.4)">
+      <path d="M-5.6 -5.6h11.2v11.2h-11.2Z" fill="#064ab1" stroke="black" stroke-width="0" stroke-linejoin="round"/>
+      <path d="M4.000000,1.656854 1.656854,4.000000 -1.656854,4.000000 -4.000000,1.656854 -4.000000,-1.656854 -1.656854,-4.000000 1.656854,-4.000000 4.000000,-1.656854Z" fill="#ffc500" stroke="black" stroke-width="0.025" stroke-linejoin="round"/>
+      <path d="M3.400000,1.408326 1.408326,3.400000 -1.408326,3.400000 -3.400000,1.408326 -3.400000,-1.408326 -1.408326,-3.400000 1.408326,-3.400000 3.400000,-1.408326Z" fill="#d81837" stroke="black" stroke-width="0.025" stroke-linejoin="round"/>
+      <path d="M-4.8 -5.6V5.6M-5.6 -4.8H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M-4.0 -5.6V5.6M-5.6 -4.0H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M-3.2 -5.6V5.6M-5.6 -3.2H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M-2.4 -5.6V5.6M-5.6 -2.4H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M-1.6 -5.6V5.6M-5.6 -1.6H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M-0.8 -5.6V5.6M-5.6 -0.8H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M0.0 -5.6V5.6M-5.6 0.0H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M0.8 -5.6V5.6M-5.6 0.8H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M1.6 -5.6V5.6M-5.6 1.6H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M2.4 -5.6V5.6M-5.6 2.4H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M3.2 -5.6V5.6M-5.6 3.2H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M4.0 -5.6V5.6M-5.6 4.0H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M4.8 -5.6V5.6M-5.6 4.8H5.6" fill="none" stroke="#082353" stroke-width="0.012" stroke-linejoin="round"/>
+      <path d="M-5.6 -5.6h0.8v0.8h-0.8Z" fill="none" stroke="white" stroke-width="0.04" stroke-linejoin="round"/>
+      <g transform="translate(-5.6 -5.88) rotate(0)">
+        <path d="M0 0H0.8M0 -.09v.18M0.8 -.09v.18" fill="none" stroke="black" stroke-width="0.014" stroke-linejoin="round"/>
+        <path d="M0 0l.12 -.04v.08Z M0.8 0l-.12 -.04v.08Z" fill="black" stroke="black" stroke-width="0" stroke-linejoin="round"/>
+        <text x="0.4" y="-0.1" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="black">0,8 m</text>
+      </g>
+      <g transform="translate(0 0) rotate(-45)">
+        <text x="0" y="-3.61" text-anchor="middle" font-family="sans-serif" font-size="0.29" font-weight="300" fill="black">60 cm</text>
+      </g>
+      <g transform="translate(0 0) rotate(-45)">
+        <text x="0" y="3.79" text-anchor="middle" font-family="sans-serif" font-size="0.29" font-weight="300" fill="black">60 cm</text>
+      </g>
+      <g transform="translate(-5.6 -6.68) rotate(0)">
+        <path d="M0 0H11.2M0 -.09v.18M11.2 -.09v.18" fill="none" stroke="black" stroke-width="0.014" stroke-linejoin="round"/>
+        <path d="M0 0l.12 -.04v.08Z M11.2 0l-.12 -.04v.08Z" fill="black" stroke="black" stroke-width="0" stroke-linejoin="round"/>
+        <text x="5.6" y="-0.1" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="black">11,2 m</text>
+      </g>
+      <g transform="translate(0 0) rotate(0)">
+        <g transform="translate(-4 0) rotate(0)">
+          <path d="M0 0H8M0 -.09v.18M8 -.09v.18" fill="none" stroke="white" stroke-width="0.014" stroke-linejoin="round"/>
+          <path d="M0 0l.12 -.04v.08Z M8 0l-.12 -.04v.08Z" fill="white" stroke="white" stroke-width="0" stroke-linejoin="round"/>
+        </g>
+      </g>
+      <g transform="translate(0 0) rotate(90)">
+        <g transform="translate(-4 0) rotate(0)">
+          <path d="M0 0H8M0 -.09v.18M8 -.09v.18" fill="none" stroke="white" stroke-width="0.014" stroke-linejoin="round"/>
+          <path d="M0 0l.12 -.04v.08Z M8 0l-.12 -.04v.08Z" fill="white" stroke="white" stroke-width="0" stroke-linejoin="round"/>
+        </g>
+      </g>
+      <text x="1.89" y="-0.15" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="white">8 m</text>
+      <text x="0.57" y="2.1" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="300" fill="white">8 m</text>
+    </g>
+    <text x="0" y="11.38" text-anchor="middle" font-family="sans-serif" font-size="0.46" font-weight="700" fill="black">Küzdőterület</text>
+    <text x="0" y="12.12" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">A szemközti oldalak távolsága 8 m.</text>
+    <text x="0" y="12.9" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">Egy elem mérete 0,8 × 0,8 m.</text>
+  </g>
+</svg>

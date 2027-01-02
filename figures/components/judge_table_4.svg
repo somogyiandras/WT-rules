@@ -1,0 +1,24 @@
+<?xml version="1.0" ?>
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="60mm" height="24.0mm" viewBox="-1 -0.4 6 2.4">
+  <!-- 1 egység = 1 m, 1:100. A pályák origója a középpont. -->
+  <g id="judge_table_4">
+    <g transform="translate(4 0.5) rotate(180)">
+      <use xlink:href="components.svg#table" x="0" y="0"/>
+      <use xlink:href="components.svg#table" x="2" y="0"/>
+      <use xlink:href="components.svg#screen_double" x="-0.1" y="-0.15"/>
+    </g>
+    <g transform="translate(0.71 1.09) rotate(180)">
+      <use xlink:href="components.svg#chair" x="0" y="0"/>
+    </g>
+    <g transform="translate(1.71 1.09) rotate(180)">
+      <use xlink:href="components.svg#chair" x="0" y="0"/>
+    </g>
+    <g transform="translate(2.71 1.09) rotate(180)">
+      <use xlink:href="components.svg#chair" x="0" y="0"/>
+    </g>
+    <g transform="translate(3.71 1.09) rotate(180)">
+      <use xlink:href="components.svg#chair" x="0" y="0"/>
+    </g>
+    <text x="2" y="1.65" text-anchor="middle" font-family="sans-serif" font-size="0.388056" font-weight="400" fill="black">Bírói és videó zsűri asztal</text>
+  </g>
+</svg>
