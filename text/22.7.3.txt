@@ -1,0 +1,1 @@
+A WT Versenyszabályzatban meghatározott formátumok mellett a verseny Health Bar rendszer alkalmazásával is lebonyolítható. A Health Bar rendszer az alábbiak szerint működik.

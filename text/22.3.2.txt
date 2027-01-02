@@ -1,0 +1,1 @@
+A csapatversenyeken a három menetből kettőt megnyerő rendszert kell alkalmazni. A mérkőzés eredményét a három menetből megnyert menetek száma határozza meg.

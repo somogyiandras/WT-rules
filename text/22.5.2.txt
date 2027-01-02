@@ -1,0 +1,1 @@
+Páros versenyszámok esetén az egyes menetek időtartama 2 perc x 3 menetre módosítható.

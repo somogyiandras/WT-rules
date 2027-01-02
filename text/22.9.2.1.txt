@@ -1,0 +1,1 @@
+Minden csapatnak az adott versenyszámhoz előírt számú versenyzőt kell neveznie (háromfős csapat: három (3) versenyző; négyfős csapat: négy (4) versenyző). Ezen túlmenően minden csapat egy (1) csereversenyzőt nevezhet.

@@ -1,0 +1,6 @@
+Csapatversenyeken a mérkőzés eredményét a WT Versenyszabályzat 16. cikkelye szerint, az alábbi döntések egyikével kell meghatározni:
+- 16.1 Győzelem a mérkőzés vezetőbíró általi leállításával (RSC)
+- 16.2 Győzelem végeredménnyel (PTF)
+- 16.6 Győzelem visszalépéssel (WDR)
+- 16.7 Győzelem kizárással (DSQ)
+- 16.9 Győzelem sportszerűtlen magatartás miatti kizárással (DQB)

@@ -1,0 +1,1 @@
+A junior versenyek meneteinek időtartama és száma az esemény felépítésétől függően módosítható; ezt az eseménykiírásban kell közzétenni.

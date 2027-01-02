@@ -1,0 +1,1 @@
+Csapatversenyen a pontkülönbségi szabály nem alkalmazható; ha azonban valamely csapat elsőként eléri a 30 pontot, ezt a csapatot kell az adott menet győztesének nyilvánítani.

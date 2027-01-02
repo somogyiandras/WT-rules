@@ -1,0 +1,1 @@
+A kiválasztott versenyzők együttes tömege nem haladhatja meg az adott versenyszámra meghatározott tömeghatárt.

@@ -1,0 +1,1 @@
+Minden csapat az adott versenyszámhoz szükséges maximális számú versenyzőt, továbbá nemenként egy (1) csereversenyzőt nevezhet. Például a háromfős férfi csapat versenyszámban legfeljebb négy (4) versenyző nevezhető. Páros versenyszámokban csereversenyző nem nevezhető.

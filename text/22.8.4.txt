@@ -1,0 +1,8 @@
+Passzivitási büntetés: Ha a versenyző a mérkőzés kerülését vagy passzív magatartást tanúsít, az alábbiakat kell alkalmazni:
+- a versenyzővel szemben passzivitási büntetést kell megítélni;
+- a következő tíz (10) másodpercben az ellenfél által szerzett valamennyi pont értéke kétszeres;
+- Health Bar rendszer használata esetén a passzív versenyző csapatának Health Bar értékéből ennek megfelelő összeget kell levonni;
+- passzivitási büntetés az alábbi cselekményekért adható:
+1) az ellenfél elől való elfutás;
+2) szándékos elesés;
+3) a mérkőzés szándékos kerülése vagy késleltetése.

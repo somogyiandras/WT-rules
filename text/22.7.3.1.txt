@@ -1,0 +1,14 @@
+Health Bar rendszer
+- Minden csapat 150 pontos Health Bar értékkel kezdi a mérkőzést.
+- A versenyző által szerzett pontokat az ellenfél csapatának Health Bar értékéből kell levonni.
+- A menet akkor ér véget, amikor valamely csapat Health Bar értéke eléri a nulla (0) pontot; ebben az esetben az ellenfél csapatát kell az adott menet győztesének nyilvánítani.
+- Ha egyik csapat Health Bar értéke sem éri el a nulla (0) pontot a rendelkezésre álló időn belül, azt a csapatot kell a menet győztesének nyilvánítani, amelynek magasabb a megmaradt Health Bar értéke.
+- Az érvényes pontok (Health Bar) a következők:
+Pontszerző cselekmény / Health Bar levonás (összesen 150)
+Érvényes ökölütés a testvédőre: -5
+Érvényes rúgás a testvédőre: -10
+Érvényes rúgás a fejre: -15
+Érvényes forduló rúgás a testvédőre: -20
+Érvényes forduló rúgás a fejre: -30
+„Gam-jeom”: -5
+Passzív magatartás: 10 másodpercig kétszeres levonás.

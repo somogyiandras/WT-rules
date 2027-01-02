@@ -1,0 +1,1 @@
+A csapatoknak minden mérkőzés előtt be kell nyújtaniuk a nevezési listát. A nevezett versenyzők együttes tömege nem haladhatja meg az adott versenyszám tömeghatárát. A nevezési lista benyújtása után azon változtatni nem lehet.

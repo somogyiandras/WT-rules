@@ -1,0 +1,9 @@
+A Rendkívüli Fegyelmi Bizottság megtárgyalja az ügyet és
+eldönti, hogy szükséges-e fegyelmi büntetést kiszabni. A tárgyalás
+eredményét haladéktalanul nyilvánosságra kell hozni. Amennyiben
+megállapításra kerül a szabálysértés, a döntést írott formában a 
+vétkes félnek át kell adni, amint az ésszerűen kivitelezhető. A 
+döntésnek tartalmaznia kell, a vonatkozó tényeket, szabályokat,
+az alátámasztó bizonyítékokat (például a tanúk nyilatkozatát), a
+kiszabott büntetést és az indoklást. A döntés másolatát csatolni
+kell a Technikai Delegált jelentéséhez.

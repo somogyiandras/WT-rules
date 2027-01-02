@@ -1,0 +1,1 @@
+A női versenyzőket 1-től (könnyebb) 2-ig (nehezebb), a férfi versenyzőket 3-tól (könnyebb) 4-ig (nehezebb) kell számozni.

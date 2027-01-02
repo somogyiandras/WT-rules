@@ -1,0 +1,1 @@
+A csapatversenyeket minden menetben váltásos mérkőzésformában kell lebonyolítani. A cserék (váltások) száma korlátlan. A becserélt versenyzőnek azonban legalább 15 másodpercig a mérkőzésben kell maradnia, mielőtt ismét lecserélhető. Ezen túlmenően egy cserét követően az ellenfél csapata a következő 10 másodpercben nem cserélheti le saját versenyzőjét.
